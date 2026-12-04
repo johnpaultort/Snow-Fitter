@@ -67,6 +67,7 @@ function sbBoardHTML() {
     <div class="form-label">Specific Traits (select 3)</div>
     <div class="checkbox-grid">
       ${checkOpt('sb-preferences','stiff','Stiff')}
+      ${checkOpt('sb-preferences', 'mid', 'Mid-Stiff')}
       ${checkOpt('sb-preferences','soft','Soft')}
       ${checkOpt('sb-preferences','stable','Stable')}
       ${checkOpt('sb-preferences','carving','Carver')}

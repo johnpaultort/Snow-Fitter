@@ -425,8 +425,11 @@ SKIS = [
         },
 
         "lengths": [162, 168, 174, 180, 186, 192],
+
         "price": "849.99",
+
         "image": "https://www.sportsbasement.com/cdn/shop/files/100295442_BLU_1.png?v=1766781510",
+
         "notes": "The 2027 Blizzard Rustler 10 hits the sweet spot for skiers who want one ski to rule the entire mountain. At 102 mm underfoot, it’s wide enough to float through fresh snow, agile enough to dance through tight terrain, and stable enough to power through chop and firmer conditions with confidence. It’s the definition of a freeride quiver killer."
     },
     
@@ -598,13 +601,13 @@ SKIS = [
 
         "skill": ["intermediate", 'advanced'],
 
-        "priority": ['stable', 'balanced'],
+        "preferred": ['stable', 'balanced'],
 
-        "preferences": ['groomers', 'trees', 'moguls', 'steeps'],
+        "terrain": ['groomers', 'trees', 'moguls', 'steeps'],
 
         "conditions": ['firm', 'slush', 'ice', 'soft'],
 
-            "preformance": {
+        "preformance": {
             "floatation": 7,
             "stability": 9,
             "quickness": 10,
@@ -632,50 +635,121 @@ SKIS = [
         "gender": ["womens"],
         "name": "Women's Black Pearl 94",
         "brand": "Blizzard",
+
         "styles": ["all-mountain", "freeride"],
+
         "skill": ["intermediate", 'advanced'],
-        "priority": ['stable', 'balanced'],
-        "behavior": ['charge', 'explore'],
-        "preferences": ['groomers', 'trees', 'steeps', 'bowls'],
-        "conditions": ['firm', 'slush', 'powder'],
+
+        "preferred": ['stable', 'balanced'],
+
+        "terrain": ['groomers', 'trees', 'steeps', 'bowls'],
+
+        "conditions": ['firm', 'slush', 'powder', 'soft', 'ice'],
+
+        "preformance": {
+            "floatation": 8,
+            "stability": 9,
+            "quickness": 7,
+            "playfulness": 7,
+            "forgiveness": 7,
+            "edge-grip": 8,
+            "versatility": 7,
+            "over-all": 7
+        },
+
+        "specs": {
+            "waist_mm": 94,
+            "core_material": "Poplar/Beech Wood Core",
+        },
+
         "waist_mm": 94,
+
         "lengths": [152, 158, 164, 170],
+
         "price": "799.99",
+
         "image": "https://www.sportsbasement.com/cdn/shop/files/100305184-PURP-2.png?v=1782791790",
+
         "notes": "An all-mountain ski with a taste for the soft stuff, the Black Pearl 94 purrs through powder and eats up big terrain—but it’s still nimble enough to slalom through tight trees and arc on hardpack. Powered by a women’s specific TrueBlend woodcore, the Black Pearl 94 will be there for you from bell to bell."
     },
     {
         "gender": ["womens"],
         "name": "Women's Sheeva 9",
         "brand": "Blizzard",
-        "styles": ["freeride"],
+
+        "styles": ["freeride", "all-mountain"],
+
         "skill": ["intermediate", "advanced"],
-        "priority": ['balanced', 'manuverable'],
-        "behavior": ['explore', 'charge'],
-        "preferences": ['trees', 'steeps', 'groomers'],
+
+        "preferred": ['balanced', 'manuverable'],
+
+        "terrain": ['trees', 'steeps', 'groomers'],
+
         "conditions": ['firm', 'slush', 'powder'],
-        "waist_mm": 96,
+
+        "preformance": {
+            "floatation": 8,
+            "stability": 7,
+            "quickness": 8,
+            "playfulness": 8,
+            "forgiveness": 7,
+            "edge-grip": 6,
+            "versatility": 9,
+            "over-all": 8
+        },
+
+        "specs": {
+            "waist_mm": 96,
+            "core_material": "Poplar/Beech/Paulownia Wood Core",
+        },
+
         "lengths": [150, 156, 162, 168],
+
         "price": "799.99",
+        
         "image": "https://www.sportsbasement.com/cdn/shop/files/100295445_BLTL_1.png?v=1766787429",
+
         "notes": "The Sheeva 9 has all the rebellious, out-of-bounds spirit of its bigger sisters, but with a narrower, more spritely waist-width for arcing on groomers and zipping through bumps. Built with a lively TrueBlend woodcore and panels of vibration-damping metal, it kicks butt everywhere and has a blast along the way. With the Sheeva 9 on your feet, the mountain is your playground."
     },
-
+    #Youth Rustler needs ratings
     # Youth Blizzard
     {
         "gender": ["youth"],
         "name": "Youth Rustler Team",
         "brand": "Blizzard",
-        "styles": ["freeride"],
+
+        "styles": ["freeride", "all-mountain"],
+
         "skill": ["beginner", "intermediate"],
-        "priority": [''],
-        "behavior": [''],
-        "preferences": [''],
-        "conditions": [''],
-        "waist_mm": 9,
+
+        "preferred": [''],
+
+        "terrain": [''],
+
+        "conditions": ['powder'],
+
+        "preformance": {
+            "floatation": 7,
+            "stability": 9,
+            "quickness": 10,
+            "playfulness": 8,
+            "forgiveness": 9,
+            "edge-grip": 10,
+            "versatility": 8,
+            "over-all": 10
+        },
+
+        "specs": {
+            "waist_mm": 90,
+            "core_material": "Wood Core",
+        },
+
         "lengths": [132, 140, 148, 156, 164],
+
         "price": "399.99",
+
         "image": "https://www.sportsbasement.com/cdn/shop/files/100295457_BKOR_1.png?v=1755721725",
+
         "notes": "Tailored specifically for junior freeriders, the Rustler Team empowers young chargers to seek jaw-dropping lines they dream about during the doldrums of summer. Available in five sizes, riders flock to the Rustler Team because it’s made for top-to-bottom runs and every playing on every ounce of terrain encountered along the way. Versatility and energy are the calling cards of the Rustler Team making it the go-to choice for junior freeride athletes all over the world."
     },
 
@@ -685,149 +759,363 @@ SKIS = [
         "gender": ["mens"],
         "name": "ARV 94 Madsteez",
         "brand": "Armada",
+
         "styles": ["park", "all-mountain"],
+
         "skill": ["intermediate", "advanced"],
-        "priority": ["playful", "manuverable"],
-        "behavior": ['poppy'],
-        "preferences": ["park", "side-hits"],
+
+        "preferred": ['playful', 'manuverable', 'forgiving'],
+
+        "terrain": ["groomers", "park"]
+
         "conditions": [''],
-        "waist_mm": 94,
+
+        "preformance": {
+            "floatation": 7,
+            "stability": 9,
+            "quickness": 9,
+            "playfulness": 8,
+            "forgiveness": 8,
+            "edge-grip": 6,
+            "versatility": 9,
+            "over-all": 9
+        },
+
+        "specs": {
+            "waist_mm": 94,
+            "core_material": "Poplar Wood Core",
+        },
+
+
         "lengths": [157, 164, 171, 178, 185],
+
         "price": "649.95",
+
         "image": "https://www.sportsbasement.com/cdn/shop/files/100306748_1.png?v=1776914439",
+
         "notes": "All-mountain twin crossover king. The all-mtn twin crossover king, the ARV 94 is the trusty multi-tool with a versatile shape and durable construction. Tip and tail rocker lets it carve, slash and boost in a variety of conditions."
     },
     {
         "gender": ["mens"],
         "name": "ARV 100 Madsteez",
         "brand": "Armada",
-        "styles": ["all-mountain", 'freeride'],
+
+        "styles": ["all-mountain", 'freeride', 'park'],
+
         "skill": ["intermediate", "advanced"],
-        "priority": [''],
-        "behavior": [''],
-        "preferences": [''],
+
+        "preferred": ['playful', 'forgive', 'manuverable'],
+        
+        "terrain": ['groomers', 'park', 'side-hits'],
+
         "conditions": ['slush', 'powder'],
-        "waist_mm": 100,
+
+        "preformance": {
+            "floatation": 7,
+            "stability": 6,
+            "quickness": 8,
+            "playfulness": 8,
+            "forgiveness": 8,
+            "edge-grip": 6,
+            "versatility": 6,
+            "over-all": 8
+        },
+
+        "specs": {
+            "waist_mm": 100,
+            "core_material": "Poplar Wood Core",
+        },
+
         "lengths": [158, 165, 172, 179, 186],
+
         "price": "749.95",
+
         "image": "https://www.sportsbasement.com/cdn/shop/files/100306747_1.png?v=1776911940",
+
         "notes": "The standard in playful all-mountain versatility. The ARV 100 is a playful, durable all-mountain twin pairing a versatile waist with tip and tail rocker to lap anything from a sneaker pow day to park and frontside laps."
     },
+    # 106 needs ratings
     {
         "gender": ["mens"],
-        "name": "ARV",
+        "name": "ARV 106 Madsteez",
         "brand": "Armada",
-        "styles": ["all-mountain"],
+
+        "styles": ["freeride", "all-mountain"],
+
         "skill": ["intermediate", "advanced"],
-        "priority": [''],
-        "behavior": [''],
-        "preferences": [''],
+
+        "preferred": [''],
+
+        "terrain": ['big-mountain'],
+
         "conditions": ['powder'],
-        "waist_mm": 106,
+
+        "preformance": {
+            "floatation": 7,
+            "stability": 9,
+            "quickness": 10,
+            "playfulness": 8,
+            "forgiveness": 9,
+            "edge-grip": 10,
+            "versatility": 8,
+            "over-all": 10
+        },
+
+        "specs": {
+            "waist_mm": 106,
+            "core_material": "Poplar Wood Core",
+        },
+
+
         "lengths": [164, 172, 180, 188],
+
         "price": "799.95",
+
         "image": "https://www.sportsbasement.com/cdn/shop/files/100306746_1.png?v=1776910518",
+
         "notes": "True one-ski quiver, all-mountain twin. The ARV 106 is the pow to piste all-mountain twin. Plenty of float for deep stashes and stout enough to stomp on with a smooth, round flex that carves, charges, slashes, and butters with ease."
     },
-    
+    # Needs scoring for 84 and 88
     # Women's ARW
     {
         "gender": ["womens"],
         "name": "Women's ARW 84",
         "brand": "Armada",
-        "styles": [""],
-        "skill": [""],
-        "priority": [''],
-        "behavior": [''],
-        "preferences": [''],
+
+        "styles": ["all-mountain", "park", "groomer"],
+
+        "skill": ["beginners", "intermediate", "advanced"],
+
+        "preferred": ['forgive', 'playful', 'manuverable', 'versatile'],
+        
+        "terrain": ['groomers', 'park'],
+
         "conditions": [''],
-        "waist_mm": 84,
+
+        "preformance": {
+            "floatation": 7,
+            "stability": 9,
+            "quickness": 10,
+            "playfulness": 8,
+            "forgiveness": 9,
+            "edge-grip": 10,
+            "versatility": 8,
+            "over-all": 10
+        },
+
+        "specs": {
+            "waist_mm": 84,
+            "core_material": "Hybrid Poplar/Composite",
+        },
+
         "lengths": [143, 150, 157, 164, 171],
+
         "price": "424.95",
+
         "image": "https://www.sportsbasement.com/cdn/shop/files/100306758_1.png?v=1776964483",
+
         "notes": "Ultra-durable, entry-level all-mountain twin. The ARW 84 is embedded with Armada’s freestyle DNA and the all-mtn chops to shred in and out of the park. Entry level price with high level performance."
     },
     {
         "gender": ["womens"],
         "name": "Women's ARW 88",
         "brand": "Armada",
-        "styles": [""],
-        "skill": [""],
-        "priority": [''],
-        "behavior": [''],
-        "preferences": [''],
+
+        "styles": ["all-mountain", "park", "groomer"],
+
+        "skill": ["intermediate", "advanced"],
+
+        "preferred": ['playful', 'manuverable', 'versatile'],
+        
+        "terrain": ['park', 'groomers', 'side-hits'],
+
         "conditions": [''],
-        "waist_mm": 88,
+
+        "preformance": {
+            "floatation": 8,
+            "stability": 7,
+            "quickness": 8,
+            "playfulness": 8,
+            "forgiveness": 9,
+            "edge-grip": 8,
+            "versatility": 9,
+            "over-all": 8
+        },
+
+        "specs": {
+            "waist_mm": 88,
+            "core_material": "Poplar Wood Core",
+        },
+
         "lengths": [156, 161, 166, 171],
+
         "price": "549.95",
+
         "image": "https://www.sportsbasement.com/cdn/shop/files/100306757_1.png?v=1776962440",
+
         "notes": "Comp-ready, all-mountain freestyle twin. The ARW 88 is built on a snappy poplar chassis for maximum pop and edge hold to carve hard and send it deep. Slight tip and tail rocker adds versatility in the park and all over the mountain."
     },
     {
         "gender": ["womens"],
         "name": "Women's AWR 94",
-        "brand": "",
-        "styles": [""],
-        "skill": [""],
-        "priority": [''],
-        "behavior": [''],
-        "preferences": [''],
+        "brand": "Armada",
+
+        "styles": ["all-mountain", "park", "groomer"],
+
+        "skill": ["intermediate", 'advanced'],
+
+        "preferred": ['playful', 'versatile'],
+        
+        "terrain": ['park', 'groomers', 'side-hits'],
+
         "conditions": [''],
-        "waist_mm": 94,
-        "lengths": [],
-        "price": "",
-        "image": "",
+
+        "preformance": {
+            "floatation": 8,
+            "stability": 9,
+            "quickness": 9,
+            "playfulness": 8,
+            "forgiveness": 7,
+            "edge-grip": 9,
+            "versatility": 9,
+            "over-all": 9
+        },
+
+        "specs": {
+            "waist_mm": 94,
+            "core_material": "Poplar Wood Core",
+        },
+
+
+        "lengths": [157, 164, 171, 178],
+
+        "price": "649.95",
+
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100306756_1.png?v=1776960646",
+
         "notes": ""
     },
     
     # Nordica (26/27 images)
     {
         "gender": ["mens"],
-        "name": "Enforcer",
+        "name": "Enforcer 94",
         "brand": "Nordica",
-        "styles": ["all-mountain"],
+
+        "styles": ["all-mountain", "groomer"],
+
         "skill": ["intermediate", "advanced"],
-        "priority": [''],
-        "behavior": [''],
-        "preferences": [''],
+
+        "preferred": ['damp', 'stable', 'powerful'],
+        
+        "terrain": ['moguls', 'groomers'],
+
         "conditions": ['firm', 'slush'],
-        "waist_mm": 94,
+
+        "preformance": {
+            "floatation": 7,
+            "stability": 10,
+            "quickness": 8,
+            "playfulness": 7,
+            "forgiveness": 6,
+            "edge-grip": 9,
+            "versatility": 8,
+            "over-all": 9
+        },
+
+        "specs": {
+            "waist_mm": 94,
+            "core_material": "Poplar/Beech Wood Core (Energy 2 TI Pulse)",
+        },
+
         "lengths": [167, 173, 179, 185, 191],
+
         "price": "799.99",
+
         "image": "https://www.sportsbasement.com/cdn/shop/files/100294730.PetrolGrey.1.png?v=1775604185",
+
         "notes": "Make each run a masterpiece with Nordica’s Enforcer 94. A favorite among skiers who spend most of their time on trails, this all-mountain ski offers exceptional versatility–and no shortage of confidence. For an outstandingly smooth and stable ride, the Enforcer 94 showcases a fresh construction that embeds both a wood core and an elastomer Pulse core between two layers of titanal. Combined with a versatile waist width, this construction boosts control and response. And thanks to its outstanding edge hold, the Enforcer 94 is at home making powerful and precise turns. Carve your signature all over the mountain with Nordica’s Enforcer 94."
     },
     {
         "gender": ["mens"],
-        "name": "Enforcer",
+        "name": "Enforcer 99",
         "brand": "Nordica",
-        "styles": ["all-mountain"],
+
+        "styles": ["all-mountain", "groomer"],
+
         "skill": ["intermediate", "advanced"],
-        "priority": [''],
-        "behavior": [''],
-        "preferences": [''],
+
+        "preferred": [''],
+
+        "terrain": [''],
+
         "conditions": ['powder', 'slush', 'firm'],
+
+        "preformance": {
+            "floatation": 7,
+            "stability": 10,
+            "quickness": 7,
+            "playfulness": 6,
+            "forgiveness": 6,
+            "edge-grip": 9,
+            "versatility": 9,
+            "over-all": 9
+        },
+
+        "specs": {
+            "waist_mm": 99,
+            "core_material": "Poplar/Beech Wood Core",
+        },
+
         "waist_mm": 99,
+
         "lengths": [167, 173, 179, 185, 191],
+
         "price": "849.99",
+
         "image": "https://www.sportsbasement.com/cdn/shop/files/100294729.BlueSand.2.png?v=1775597400",
+
         "notes": "Nordica’s Enforcer 99 embodies everything an all-mountain ski should be–and perfects it. Incredibly playful and versatile, it’s at home in any terrain and all conditions. For an remarkably smooth and powerful ride, the Enforcer 99 features a fresh construction that embeds both a wood core and an elastomer Pulse core between two layers of titanal. Combined with a wider waist, this construction maximizes control and response while also excelling in softer snow. This ski inherits the legendary performance of the Enforcer collection–and then builds upon it to amplify your confidence. Ski everything with ease with Nordica’s Enforcer 99."
     },
     
     # Women's Nordica
     {
+        "gender": ["womens"]
         "name": "Women's Santa Ana 87",
-        "brand": "",
-        "styles": [""],
-        "skill": [""],
+        "brand": "Nordica",
+
+        "styles": ["all-mountain", "groomer", "freeride"],
+
+        "skill": ["intermediate", "advanced"],
+
         "priority": [''],
-        "behavior": [''],
+
         "preferences": [''],
+
         "conditions": [''],
-        "waist_mm": 87,
-        "lengths": [],
-        "price": "",
-        "image": "",
+
+        "preformance": {
+            "floatation": 7,
+            "stability": 10,
+            "quickness": 7,
+            "playfulness": 6,
+            "forgiveness": 6,
+            "edge-grip": 9,
+            "versatility": 9,
+            "over-all": 9
+        },
+
+        "specs": {
+            "waist_mm": 87,
+            "core_material": "TSM Pulse Core",
+        },
+
+        "lengths": [150, 155, 161, 167, 173],
+
+        "price": "699.99",
+
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100294736_CBB_1.png?v=1767052971",
+
         "notes": ""
     },
     {

@@ -2,9 +2,8 @@ import json
 
 SNOWBOARDS = [
 
-    #
-
     # Bataleon
+        # Mens Snowboards
     {
         # Identity
         "name": "Whatever",
@@ -166,7 +165,8 @@ SNOWBOARDS = [
         "notes": "Our flagship twin tip, and for good reason. The Bataleon Evil Twin is the perfect go-anywhere, do-anything freestyle board for the entire mountain; take it to the jib zone, take it to the medium line, seek out every single sidehit on the mountain… it literally does it all. Purpose-built to give you everything you need in a park board, the Evil Twin features our 3D tips and tails, our patented Triple Base Technology design, a carbon-fiber SuperTube™ for pop and response, and super-durable, vibration-damping urethane FlexWalls™."
     },
     
-    #Womens Boards
+# Bataleon
+    # Women Bataleon
     {
         "gender": "womens",
         "name": "Push Up",
@@ -174,16 +174,16 @@ SNOWBOARDS = [
         "price": "539.95",
         "image": "https://www.sportsbasement.com/cdn/shop/files/100309165_1.png?v=1780611235",
 
-        "styles": ["all-mountain"],
-        "skill": ["intermediate", "advanced"],
+        "styles": ["all-mountain", "park", "freeride"],
+        "skill": ["beginner", "intermediate", "advanced"],
 
-        "terrain": [""],
-        "conditions": [""],
-        "feel": [""],
-        "traits": [""],
+        "terrain": ["everything"],
+        "conditions": ["everything"],
+        "feel": ["playful", "responsive", "agro", "balanced"],
+        "traits": ["mid", "butters", "jumps", "rails"],
 
         "shape": "directional-twin",
-        "profile": "",
+        "profile": "Medium Camber",
         "flex": 4,
         
         "sizes": [
@@ -231,7 +231,10 @@ SNOWBOARDS = [
             },
         ],
 
-        "notes": ""
+        "notes": (
+        "The Push Up is a premium women’s snowboard engineered for ultimate versatility. Featuring advanced 3D shaping and a playful mid-soft flex, it effortlessly transitions from floating in deep powder to carving on fresh groomers. " 
+        "Combine this with our Carbon SuperTubes™ to ensure a lively feel, and the Push Up is the advanced snowboarder’s ultimate companion to conquer the entire mountain, whether you’re weaving through trees, floating in deep snow, or hitting features."
+        )  
     },
     {
         "gender": "womens",
@@ -249,44 +252,63 @@ SNOWBOARDS = [
         "traits": [""],
 
         "shape": "directional-twin",
-        "profile": "",
+        "profile": "Medium Camber",
         "flex": 3,
         
         
         "sizes": [
             {
-                "length": ,
-                "width": "",
-                "waistWidth": ,
-                "minWeight": ,
-                "maxWeight": 
+                "length": 138,
+                "width": "Regular",
+                "waistWidth": 23.4,
+                "minWeight": 78,
+                "maxWeight": 122
             },
             {
-                "length": ,
-                "width": "",
-                "waistWidth": ,
-                "minWeight": ,
-                "maxWeight": 
+                "length": 140,
+                "width": "Regular",
+                "waistWidth": 23.6,
+                "minWeight": 82,
+                "maxWeight": 126
             },
             {
-                "length": ,
-                "width": "",
-                "waistWidth": ,
-                "minWeight": ,
-                "maxWeight": 
+                "length": 143,
+                "width": "Regular",
+                "waistWidth": 23.8,
+                "minWeight": 89,
+                "maxWeight": 133
             },
             {
-                "length": ,
-                "width": "",
-                "waistWidth": ,
-                "minWeight": ,
-                "maxWeight": 
+                "length": 146,
+                "width": "Regular",
+                "waistWidth": 24.0,
+                "minWeight": 95,
+                "maxWeight": 139
+            },
+            {
+                "length": 149,
+                "width": "Regular",
+                "waistWidth": 24.2,
+                "minWeight": 102,
+                "maxWeight": 146 
+            },
+            {
+                "length": 152,
+                "width": "Regular",
+                "waistWidth": 24.4,
+                "minWeight": 113,
+                "maxWeight": 157
             },
         ],
-        "notes": ""
+        "notes": (
+            "Built for ambitious women eager to level up, the Feelbetter snowboard is the ultimate all-mountain progression machine. "
+            "It features a directional twin outline, an inviting flex pattern that boosts confidence, and Bataleon’s signature 3D shaping for a smooth, catch-free feel on any terrain. " 
+            "Whether you’re cruising groomers or hitting your first park laps, this snowboard was designed to elevate your riding experience and put a smile on your face every time you strap in."
+        )
     },
 
     # Capita
+        # Mens
     {
         "gender": "mens",
         "name": "Resort Twin",
@@ -432,6 +454,56 @@ SNOWBOARDS = [
         "notes": "Capitas staple in my opinion, cannot go wrong with this board as it does everything great."
     },
     {
+        # Identity
+        "name": "Mega Death",
+        "brand": "Capita",
+        "gender": ["mens"],
+        "price": "1,199.95",
+        "image": "",
+
+        # Riding Style
+        "styles": [""],
+        "skill": [""],
+
+        # Riding Characteristics
+        "terrain": [""],
+        "conditions": [""],
+        "feel": [""],
+        "traits": [""],
+
+        "shape": "",
+        "profile": "",
+        "flex": ,
+
+        # Sizing
+        "sizes": [
+            {
+                "length": ,
+                "width": "",
+                "waistWidth": ,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": ,
+                "width": "",
+                "waistWidth": ,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": ,
+                "width": "",
+                "waistWidth": ,
+                "minWeight": ,
+                "maxWeight": 
+            },
+        ],
+
+        "notes": (
+       )
+    }
+    {
         "gender": "mens",
         "name": "Mega Death",
         "brand": "Capita",
@@ -546,6 +618,56 @@ SNOWBOARDS = [
         "notes": "For those who like simple. Any board from the United Shapes line comes with matte top sheet. This board is for those who want to do everything, this board has no limits. "
                  "Not to mention the tortional flex this board has allows for quick response."
     },
+    {
+        # Identity
+        "name": "",
+        "brand": "",
+        "gender": [""],
+        "price": "",
+        "image": "",
+
+        # Riding Style
+        "styles": [""],
+        "skill": [""],
+
+        # Riding Characteristics
+        "terrain": [""],
+        "conditions": [""],
+        "feel": [""],
+        "traits": [""],
+
+        "shape": "",
+        "profile": "",
+        "flex": ,
+
+        # Sizing
+        "sizes": [
+            {
+                "length": ,
+                "width": "",
+                "waistWidth": ,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": ,
+                "width": "",
+                "waistWidth": ,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": ,
+                "width": "",
+                "waistWidth": ,
+                "minWeight": ,
+                "maxWeight": 
+            },
+        ],
+
+        "notes": (
+       )
+    }
     {
         "gender": "mens",
         "name": "Deep Reach",
@@ -1205,6 +1327,106 @@ SNOWBOARDS = [
         "image": "https://www.sportsbasement.com/cdn/shop/files/100286228_FTRK_1.png?v=1750432453",
         "notes": "."
     },
+    {
+        # Identity
+        "name": "",
+        "brand": "",
+        "gender": [""],
+        "price": "",
+        "image": "",
+
+        # Riding Style
+        "styles": [""],
+        "skill": [""],
+
+        # Riding Characteristics
+        "terrain": [""],
+        "conditions": [""],
+        "feel": [""],
+        "traits": [""],
+
+        "shape": "",
+        "profile": "",
+        "flex": ,
+
+        # Sizing
+        "sizes": [
+            {
+                "length": ,
+                "width": "",
+                "waistWidth": ,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": ,
+                "width": "",
+                "waistWidth": ,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": ,
+                "width": "",
+                "waistWidth": ,
+                "minWeight": ,
+                "maxWeight": 
+            },
+        ],
+
+        "notes": (
+       )
+    }
+    {
+        # Identity
+        "name": "",
+        "brand": "",
+        "gender": [""],
+        "price": "",
+        "image": "",
+
+        # Riding Style
+        "styles": [""],
+        "skill": [""],
+
+        # Riding Characteristics
+        "terrain": [""],
+        "conditions": [""],
+        "feel": [""],
+        "traits": [""],
+
+        "shape": "",
+        "profile": "",
+        "flex": ,
+
+        # Sizing
+        "sizes": [
+            {
+                "length": ,
+                "width": "",
+                "waistWidth": ,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": ,
+                "width": "",
+                "waistWidth": ,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": ,
+                "width": "",
+                "waistWidth": ,
+                "minWeight": ,
+                "maxWeight": 
+            },
+        ],
+
+        "notes": (
+       )
+    }
     {
         "gender": ["womens"],
         "name": "Cultivator",

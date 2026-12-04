@@ -821,3 +821,149 @@ nav{
 @media(max-width:520px){.form-row{grid-template-columns:1fr;}.sport-cards{flex-direction:column;align-items:center;}.hero h1{font-size:3rem;}}
 .page{animation:fadeIn .25s ease;}
 @keyframes fadeIn{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}
+
+
+/* ================================
+   SNOW FITTER HOMEPAGE
+================================ */
+
+.home-container {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 65px 25px 30px;
+    color: white;
+}
+
+.home-hero {
+    margin-bottom: 65px;
+}
+
+.home-eyebrow {
+    color: #4ade80;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.home-hero h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(55px, 9vw, 95px);
+    letter-spacing: 2px;
+    line-height: 1;
+    margin-bottom: 15px;
+}
+
+.home-subtitle {
+    color: #999;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+}
+
+.directory-heading {
+    margin-bottom: 25px;
+}
+
+.directory-heading h2 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 25px;
+    margin-bottom: 7px;
+}
+
+.directory-heading p {
+    color: #888;
+    font-size: 14px;
+}
+
+.directory-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.directory-card {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    min-height: 150px;
+    padding: 25px;
+
+    background: #171717;
+    border: 1px solid #292929;
+    border-radius: 12px;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.directory-card:hover {
+    border-color: #4ade80;
+    background: #1d241f;
+    transform: translateY(-3px);
+}
+
+.card-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 55px;
+    height: 55px;
+
+    background: #222d25;
+    border-radius: 10px;
+
+    font-size: 25px;
+}
+
+.card-content h3 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.card-content p {
+    color: #929292;
+    font-size: 13px;
+    line-height: 1.6;
+    max-width: 280px;
+}
+
+.card-arrow {
+    margin-left: auto;
+    color: #4ade80;
+    font-size: 24px;
+}
+
+.home-footer {
+    margin-top: 75px;
+    padding-top: 25px;
+    border-top: 1px solid #292929;
+
+    color: #666;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+@media (max-width: 650px) {
+
+    .home-container {
+        padding: 45px 18px 25px;
+    }
+
+    .home-hero {
+        margin-bottom: 45px;
+    }
+
+    .directory-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .directory-card {
+        min-height: 125px;
+        padding: 18px;
+    }
+}

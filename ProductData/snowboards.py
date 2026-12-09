@@ -1261,9 +1261,66 @@ SNOWBOARDS = [
 
     # United Shapes (25/26 images)
     {
+        "name": "Object",
+        "brand": "United Shapes",
+        "gender": ["mens", "womens"],
+        "price": "579.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100311646-ONE-1.png?v=1784923822&width=800&height=800&crop=center",
+
+        # Riding Style
+        "styles": ["all-mountain", "park"],
+        "skill": ["intermediate", "advanced"],
+
+        # Riding Characteristics
+        "terrain": ["groomers", "park"],
+        "conditions": ["firm", "groomed", "slush"],
+        "feel": ["playful", "balanced"],
+        "traits": ["mid", "stable", "butter", "rails", "jumps"],
+
+        "shape": "True-Twin",
+        "profile": "Camber",
+        "flex": 5,
+
+        # Sizing
+        "sizes": [
+            {
+                "length": 148,
+                "width": "Regular",
+                "waistWidth": 24.5,
+                "minWeight": 100,
+                "maxWeight": 170
+            },
+            {
+                "length": 152,
+                "width": "Regular",
+                "waistWidth": 24.9,
+                "minWeight": 120,
+                "maxWeight": 190
+            },
+            {
+                "length": 156,
+                "width": "Regular",
+                "waistWidth": 25.3,
+                "minWeight": 120,
+                "maxWeight": 200
+            },
+            {
+                "length": 160,
+                "width": "Regular",
+                "waistWidth": 25.7,
+                "minWeight": 140,
+                "maxWeight": 220
+            },
+        ],
+
+        "notes": (
+            "Designed for riders who want freestyle freedom without giving up stability, edge hold, or confidence outside the park. The Object is balanced, poppy, and ready to turn the whole mountain into a feature."
+       )
+    },
+    {
         "name": "Horizon",
         "brand": "United Shapes",
-        "gender": "mens",
+        "gender": ["mens", "womens"],
         "price": "699.00",
         "image": "https://www.sportsbasement.com/cdn/shop/files/100295818_1.png?v=1766423862",
 
@@ -1323,7 +1380,7 @@ SNOWBOARDS = [
     {
         "name": "Cadet",
         "brand": "United Shapes",
-        "gender": "mens",
+        "gender": ["womens", "mens"],
         "price": "799.00",
         "image": "https://www.sportsbasement.com/cdn/shop/files/100295816_1.png?v=1766425330",
 
@@ -1383,7 +1440,7 @@ SNOWBOARDS = [
     {
         "name": "Deep Reach",
         "brand": "United Shapes",
-        "gender": "mens",
+        "gender": ["womens", "mens"],
         "price": "799.00",
         "image": "https://www.sportsbasement.com/cdn/shop/files/100311644-ONE-1.png?v=1784907685",
 
@@ -1436,747 +1493,2022 @@ SNOWBOARDS = [
 
     # Lib Tech
     {
-        "gender": "mens",
-        "name": "Skate Banana",
-        "brand": "Lib Tech",
-        "styles": ["freestyle"],
-        "skill": ["beginner", "intermediate", "advanced"],
-        "shape": "true-twin",
-        "flex": 5,
-        "lengths": [144, 147, 150, 153, 156, 159, 162],
-        "price": "579.99",
-        "image": "",
-        "notes": ""
-    },
-    
-    # Orca's
-    {
-        "gender": "mens",
-        "name": "Golden Orca",
-        "brand": "Lib Tech",
-        "styles": ["freeride"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "directional",
-        "flex": 7,
-        "lengths": [144, 147, 150, 153, 156, 159, 162],
-        "price": "849.99",
-        "image": "",
-        "notes": ""
-    },
-    {
-        "gender": "mens",
-        "name": "T.rice Orca II",
-        "brand": "Lib Tech",
-        "styles": ["freeride"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "directional",
-        "flex": 7,
-        "lengths": [144, 147, 150, 153, 156, 159, 162],
-        "price": "749",
-        "image": "",
-        "notes": ""
-    },
-    {
-        "gender": "mens",
-        "name": "Apex Orca II",
-        "brand": "Lib Tech",
-        "styles": ["freeride"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "directional",
-        "flex": 7,
-        "lengths": [144, 147, 150, 153, 156, 159, 162],
-        "price": "1,299.99",
-        "image": "",
-        "notes": ""
-    },
-    
-    # Look over these some more since lib is confusing.
-    {
-        "gender": "mens",
-        "name": "Skunk Ape",
-        "brand": "Lib Tech",
-        "styles": ["all-mountain"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "directional-twin",
-        "flex": 7,
-        "lengths": [144, 147, 150, 153, 156, 159, 162],
-        "price": "699.99",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100403296_1.png?v=1789826315",
-        "notes": ""
-    },
-    {
-        "gender": "mens",
-        "name": "Skunk Ape Camber",
-        "brand": "Lib Tech",
-        "styles": ["park"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "directional-twin",
-        "flex": 7,
-        "lengths": [144, 147, 150, 153, 156, 159, 162],
-        "price": "699.99",
-        "image": "https://www.lib-tech.com/media/catalog/product/cache/bd322120d976889db2881a06b8dbba23/2/0/2026-2027-Lib-Tech-Trice-ORCA-II-Snowboard-2400x2400.jpg",
-        "notes": "Directonal board that does everything from groomers down to powder, this is an everday board that you cannot get enough from."
-    },
-    {
-        "gender": "mens",
         "name": "DPR",
         "brand": "Lib Tech",
-        "styles": ["all-mountain"],
-        "skill": ["beginner", "intermediate", "advanced"],
-        "shape": "directional-twin",
-        "flex": 6,
-        "lengths": [144, 148, 152, 156, 160],
+        "gender": "mens",
         "price": "499",
         "image": "https://www.lib-tech.com/media/catalog/product/cache/bd322120d976889db2881a06b8dbba23/2/0/2025-2026-Lib-Tech-dPr-Snowboard.jpg",
-        "notes": "The price tag this has is insane for a board that can do anything the price justifies it. There are boards that feel the exact same for way more."
+
+        "styles": ["all-mountain"],
+        "skill": ["intermediate", "advanced"],
+
+        "terrain": ["groomers", "park", "steep", "off", "everything"],
+        "conditions": ["firm", "groomed", "powder", "slush", "everything"],
+        "feel": ["playful", "responsive", "agro", "balanced"],
+        "traits": ["mid", "stable", "powder", "ice", "butters", "rails", "jumps"],
+
+        "shape": "Directional-Twin",
+        "profile": "Early Rise Directional Camber",
+        "flex": 5-6,
+
+        "sizes": [
+            {
+                "length": 147,
+                "width": "Regular",
+                "waistWidth": 24.8,
+                "minWeight": 50,
+                "maxWeight": 220
+            },
+            {
+                "length": 150,
+                "width": "Regular",
+                "waistWidth": 25,
+                "minWeight": 60,
+                "maxWeight": 200
+            },
+            {
+                "length": 152,
+                "width": "Regular",
+                "waistWidth": 25.1,
+                "minWeight": 80,
+                "maxWeight": 200
+            },
+            {
+                "length": 154,
+                "width": "Regular",
+                "waistWidth": 25.2,
+                "minWeight": 85,
+                "maxWeight": 200
+            },
+            {
+                "length": 156,
+                "width": "Regular",
+                "waistWidth": 25.5,
+                "minWeight": 90,
+                "maxWeight": 200
+            },
+            {
+                "length": 158,
+                "width": "Regular",
+                "waistWidth": 25.6,
+                "minWeight": 95,
+                "maxWeight": 200
+            },
+            {
+                "length": 159,
+                "width": "Wide",
+                "waistWidth": 26.5,
+                "minWeight": 110,
+                "maxWeight": 220
+            },
+            {
+                "length": 160,
+                "width": "Regular",
+                "waistWidth": 25.7,
+                "minWeight": 115,
+                "maxWeight": 200
+            },
+            {
+                "length": 162,
+                "width": "Wide",
+                "waistWidth": 26.5,
+                "minWeight": 115,
+                "maxWeight": 200
+            },
+        ],
+
+        "notes": (
+            "The DPR is a developmental project realized. Lib Co-founder Pete Saari and crew spent 10 years developing the Double Dip to freestyle perfection. The DPR takes all of those sidecut, shape, profile and geometry refinements and learnings and applies them to an all new directional freestyle resort minded dream stick. " 
+            "The DPR is focused on making the most of your local resort terrain every day with an eye on agile trenched carving, trick progression, switch landings and ripping pow days when they come your way. The early rise nose is forgiving, initiates turns effortlessly and floats pow. A mild camber brings the board to life and adds powerful pop in the tail. " 
+            "A radial sidecut with mini-mag and equal nose and tail widths make this a very user friendly freestyle stick in the park or blasting side hits. Handcrafted at Mervin, this is a fine tuned, well built modern classic, ready to take and make the most out of every turn, hit and line on the mountain all season long..."
+        )
     },
     {
-        "gender": "mens",
-        "name": "T.rice Pro",
+        "name": "Cold Brew",
         "brand": "Lib Tech",
-        "styles": ["freeride"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "directional",
-        "flex": 7,
-        "lengths": [144, 147, 150, 153, 156, 159, 162],
-        "price": "749",
+        "gender": ["mens"],
+        "price": "549.99",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100403295_1.png?v=1789827958&width=800&height=800&crop=center",
+
+        # Riding Style
+        "styles": ["all-mountain", "freeride"],
+        "skill": ["beginner", "intermediate"],
+
+        # Riding Characteristics
+        "terrain": ["groomers", "steep", "off"],
+        "conditions": ["firm", "groomed", "powder", "slush", "everything"],
+        "feel": ["responsive", "balanced"],
+        "traits": ["mid", "stable", "powder", "ice"],
+
+        "shape": "Directional",
+        "profile": "Hybrid Directional C2",
+        "flex": 5-7,
+
+        # Sizing
+        "sizes": [
+            {
+                "length": 149,
+                "width": "Regular",
+                "waistWidth": 25.6,
+                "minWeight": 85,
+                "maxWeight": 200
+            },
+            {
+                "length": 153,
+                "width": "Regular",
+                "waistWidth": 25.7,
+                "minWeight": 90,
+                "maxWeight": 200
+            },
+            {
+                "length": 155,
+                "width": "Regular",
+                "waistWidth": 25.8,
+                "minWeight": 95,
+                "maxWeight": 200
+            },
+            {
+                "length": 155,
+                "width": "Wide",
+                "waistWidth": 26.6,
+                "minWeight": 100,
+                "maxWeight": 200
+            },
+            {
+                "length": 157,
+                "width": "Regular",
+                "waistWidth": 26.2,
+                "minWeight": 100,
+                "maxWeight": 200
+            },
+            {
+                "length": 158,
+                "width": "Wide",
+                "waistWidth": 26.8,
+                "minWeight": 100,
+                "maxWeight": 200
+            },
+            {
+                "length": 159,
+                "width": "Regular",
+                "waistWidth": 26.3,
+                "minWeight": 110,
+                "maxWeight": 200
+            },
+            {
+                "length": 161,
+                "width": "Regular",
+                "waistWidth": 26.5,
+                "minWeight": 110,
+                "maxWeight": 200
+            },
+            {
+                "length": 163,
+                "width": "Wide",
+                "waistWidth": 26.8,
+                "minWeight": 120,
+                "maxWeight": 200
+            },
+        ],
+
+        "notes": (
+            "A directional all terrain freeride focused but freestyle ready design that includes a floaty directional nose that reduces fatigue and maximizes fun in pow and crud. A new updated tail shape. " 
+            "Near mid-wide widths and Magne-Traction® serrated edge technology for incredible hold, toe drag free carving and improved float. Built with a long lasting FSC® certified eco core and low maintenance eco sublimated base this board is absolutely brewed to perfection."
+       )
+    },
+    {
+        "name": "Skate Banana",
+        "brand": "Lib Tech",
+        "gender": ["mens"],
+        "price": "579.99",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100403292_1.png?v=1789771671&width=800&height=800&crop=center",
+
+        # Riding Style
+        "styles": ["all-mountain", "park"],
+        "skill": ["beginner", "intermediate"],
+
+        # Riding Characteristics
+        "terrain": ["groomers", "park", "steep"],
+        "conditions": ["firm", "groomed", "powder", "slush", "everything"],
+        "feel": ["playful", "responsive", "balanced"],
+        "traits": ["mid", "stable", "powder", "ice", "butters", "rails", "jumps"],
+
+        "shape": "True-Twin",
+        "profile": "Original Banana Hybrid",
+        "flex": 5-6,
+
+        # Sizing
+        "sizes": [
+            {
+                "length": 150,
+                "width": "Regular",
+                "waistWidth": 25,
+                "minWeight": 65,
+                "maxWeight": 200
+            },
+            {
+                "length": 152,
+                "width": "Regular",
+                "waistWidth": 25.2,
+                "minWeight": 70,
+                "maxWeight": 200
+            },
+            {
+                "length": 153,
+                "width": "Wide",
+                "waistWidth": 26.1,
+                "minWeight": 75,
+                "maxWeight": 200
+            },
+            {
+                "length": 154,
+                "width": "Regular",
+                "waistWidth": 25.3,
+                "minWeight": 75,
+                "maxWeight": 200
+            },
+            {
+                "length": 156,
+                "width": "Regular",
+                "waistWidth": 25.5,
+                "minWeight": 80,
+                "maxWeight": 200
+            },
+            {
+                "length": 156,
+                "width": "Wide",
+                "waistWidth": 26.5,
+                "minWeight": 80,
+                "maxWeight": 200
+            },
+            {
+                "length": 159,
+                "width": "Regular",
+                "waistWidth": 25.5,
+                "minWeight": 85,
+                "maxWeight": 200
+            },
+            {
+                "length": 159,
+                "width": "Wide",
+                "waistWidth": 26.5,
+                "minWeight": 85,
+                "maxWeight": 200
+            },
+            {
+                "length": 162,
+                "width": "Wide",
+                "waistWidth": 26.5,
+                "minWeight": 90,
+                "maxWeight": 200
+            },
+        ],
+
+        "notes": (
+            "Since we launched it, the Skate Banana has won countless contests, awards, stacked NBD clips, prevented over 15000 scorpions, inspired countless imitation variations and miles of smiles."
+
+            "If you are new to the game, the skate banana is the most fun, user friendly, resort minded, ATV freestyle board ever to hit the slopes. Our 20 year model stays true to the original revolutionary award winning “Banana Tech” rocker/camber hybrid contour that redefined modern snowboard design. This fun, easy to ride, high performance dream stick rips hardpack, carves ice, jibs, and floats effortlessly in powder."
+            "Loaded with features like an FSC® certified Aspen/Paulownia core, sintered knife cut base, Magne-Traction® serrated edges, this is the perfect board to progress on whether you are just getting started, know the game and love good times or are a pro like Brandon Reis stacking clips."
+       )
+    },
+    {
+        "name": "T.Rice Pro",
+        "brand": "Lib Tech",
+        "gender": "mens",
+        "price": "699.99",
         "image": "https://www.lib-tech.com/media/catalog/product/cache/bd322120d976889db2881a06b8dbba23/2/0/2026-2027-Lib-Tech-Trice-ORCA-II-Snowboard-2400x2400.jpg",
-        "notes": "Directonal board that does everything from groomers down to powder, this is an everday board that you cannot get enough from."
+        
+        "styles": ["all-mountain", "park", "freeride"],
+        "skill": ["intermediate", "advanced"],
+
+        "terrain": ["groomers", "park", "steep", "off", "everything"],
+        "conditions": ["firm", "groomed", "powder", "slush", "everything"],
+        "feel": ["playful", "responsive", "agro", "balanced"],
+        "traits": ["mid", "stable", "carving", "charger", "powder", "ice", "rails", "jumps"],
+
+        "shape": "True-Twin",
+        "profile": "Hybrid C2",
+        "flex": 6-7,
+
+        "sizes": [
+            {
+                "length": 148,
+                "width": "Regular",
+                "waistWidth": 25.2,
+                "minWeight": 75,
+                "maxWeight": 200
+            },
+            {
+                "length": 153,
+                "width": "Regular",
+                "waistWidth": 25.3,
+                "minWeight": 100,
+                "maxWeight": 200
+            },
+            {
+                "length": 155,
+                "width": "Regular",
+                "waistWidth": 25.5,
+                "minWeight": 110,
+                "maxWeight": 200
+            },
+            {
+                "length": 157,
+                "width": "Regular",
+                "waistWidth": 25.8,
+                "minWeight": 120,
+                "maxWeight": 200
+            },
+            {
+                "length": 157,
+                "width": "Wide",
+                "waistWidth": 26.3,
+                "minWeight": 125,
+                "maxWeight": 200
+            },
+            {
+                "length": 159,
+                "width": "Regular",
+                "waistWidth": 25.9,
+                "minWeight": 125,
+                "maxWeight": 200
+            },
+            {
+                "length": 161,
+                "width": "Regular",
+                "waistWidth": 26,
+                "minWeight": 130,
+                "maxWeight": 200
+            },
+            {
+                "length": 161,
+                "width": "Wide",
+                "waistWidth": 26.5,
+                "minWeight": 135,
+                "maxWeight": 200
+            },
+            {
+                "length": 164,
+                "width": "Regular",
+                "waistWidth": 26.2,
+                "minWeight": 140,
+                "maxWeight": 200
+            },
+            {
+                "length": 164,
+                "width": "Wide",
+                "waistWidth": 26.7,
+                "minWeight": 145,
+                "maxWeight": 200
+            },
+        ],
+
+        "notes": (
+            "Travis’ favorite Jackson Hole designed / globally tested and newly updated twin shape in lightweight, long lasting, environmentally friendly, powerful HP construction. The T.Rice Pro HP is a versatile stick that will allow you to push your limits anywhere on the mountain and is still playful enough to be your daily driver. The perfect resort snowboard from the world’s best snowboarder."
+        )
+    },
+    {
+        "name": "Skunk Ape",
+        "brand": "Lib Tech",
+        "gender": "mens",
+        "price": "699.99",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100403296_1.png?v=1789826315",
+
+        "styles": ["all-mountain", "freeride"],
+        "skill": ["intermediate", "advanced"],
+
+        "terrain": ["groomers", "steep", "off", "everything"],
+        "conditions": ["firm", "groomed", "powder", "slush", "everything"],
+        "feel": ["balanced"],
+        "traits": ["stiff", "stable", "powder", "ice"],
+
+        "shape": "Directional-Twin",
+        "profile": "Hybrid Directional C2x",
+        "flex": 7,
+
+        "sizes": [
+            {
+                "length": 157,
+                "width": "Wide",
+                "waistWidth": 26.8,
+                "minWeight": 140,
+                "maxWeight": 200
+            },
+            {
+                "length": 161,
+                "width": "Wide",
+                "waistWidth": 26.8,
+                "minWeight": 145,
+                "maxWeight": 200
+            },
+            {
+                "length": 163,
+                "width": "Ultra Wide",
+                "waistWidth": 28,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 165,
+                "width": "Wide",
+                "waistWidth": 26.8,
+                "minWeight": 145,
+                "maxWeight": 200
+            },
+            {
+                "length": 169,
+                "width": "Wide",
+                "waistWidth": 26.8,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 170,
+                "width": "Ultra Wide",
+                "waistWidth": 28.5,
+                "minWeight": 160,
+                "maxWeight": 200
+            },
+            {
+                "length": 173,
+                "width": "Ultra Wide",
+                "waistWidth": 28.5,
+                "minWeight": 170,
+                "maxWeight": 200
+            },
+        ],
+
+        "notes": (
+            "Our experiMENTAL Division’s big guy “dream board” project gets a nose job! Constant testing and refinement by Trevor Phillips, Krush Kulesza, Neil Green and Kurt Jensen make this the best larger gentlemen’s power freestyle stick on the planet. " 
+            "A slightly more relaxed longer nose shape for pow float. This ape is absolutely resort ready... hit the rails or put it on rail and trench, your toes won’t drag but your knuckles might. Built in ultra-light HP construction for easy on the front foot chair rides."
+        )
+    },
+    {
+        "name": "Skunk Ape Camber",
+        "brand": "Lib Tech",
+        "gender": "mens",
+        "price": "699.99",
+        "image": "https://www.lib-tech.com/media/catalog/product/cache/bd322120d976889db2881a06b8dbba23/2/0/2026-2027-Lib-Tech-Trice-ORCA-II-Snowboard-2400x2400.jpg",
+
+        "styles": ["all-mountain", "park"],
+        "skill": ["intermediate", "advanced"],
+
+        "terrain": ["groomers", "park", "steep", "off"],
+        "conditions": ["firm", "groomed", "powder", "slush"],
+        "feel": ["balanced"],
+        "traits": ["stiff", "Stable", "powder", "ice"],
+
+        "shape": "Directional-Twin",
+        "profile": "Traditional Camber",
+        "flex": 7,
+
+        "sizes": [
+            {
+                "length": 157,
+                "width": "Wide",
+                "waistWidth": 26.8,
+                "minWeight": 140,
+                "maxWeight": 200
+            },
+            {
+                "length": 161,
+                "width": "Wide",
+                "waistWidth": 26.8,
+                "minWeight": 145,
+                "maxWeight": 200
+            },
+            {
+                "length": 163,
+                "width": "Ultra Wide",
+                "waistWidth": 28,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 165,
+                "width": "Wide",
+                "waistWidth": 26.8,
+                "minWeight": 145,
+                "maxWeight": 200
+            },
+            {
+                "length": 169,
+                "width": "Wide",
+                "waistWidth": 26.8,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 170,
+                "width": "Ultra Wide",
+                "waistWidth": 28.5,
+                "minWeight": 160,
+                "maxWeight": 200
+            },
+            {
+                "length": 173,
+                "width": "Ultra Wide",
+                "waistWidth": 28.5,
+                "minWeight": 170,
+                "maxWeight": 200
+            },
+        ],
+
+        "notes": (
+            "Our experiMENTAL Division’s big guy “dream board” IN CAMBER! Constant testing and refinement by Trevor Phillips, Krush Kulesza, Neil Green and Kurt Jensen make this the best larger gentlemen’s power freestyle stick on the planet. A slightly more relaxed longer nose shape for pow float. " 
+            "This ape is absolutely resort ready... hit the rails or put it on rail and trench, your toes won’t drag but your knuckles might. Built in ultra-light HP construction for easy on the front foot chair rides."
+        )
+    },
+    {
+        "name": "Golden Orca",
+        "brand": "Lib Tech",
+        "gender": "mens",
+        "price": "849.99",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100403300_1.png?v=1789832406&width=800&height=800&crop=center",
+
+        "styles": ["all-mountain"],
+        "skill": ["intermediate", "advanced"],
+
+        "terrain": ["groomers", "park", "steep", "off"],
+        "conditions": ["firm", "groomed", "powder", "slush"],
+        "feel": ["responsive", "agro", "balanced"],
+        "traits": ["stiff", "stable", "charger", "powder", "ice", "jumps"],
+
+        "shape": "Directional",
+        "profile": "Hybrid Directional C2x",
+        "flex": 7-8,
+
+        "sizes": [
+            {
+                "length": 150,
+                "width": "Regular",
+                "waistWidth": 26,
+                "minWeight": 130,
+                "maxWeight": 200
+            },
+            {
+                "length": 153,
+                "width": "Regular",
+                "waistWidth": 26.3,
+                "minWeight": 145,
+                "maxWeight": 200
+            },
+            {
+                "length": 155,
+                "width": "Regular",
+                "waistWidth": 26.4,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 157,
+                "width": "Regular",
+                "waistWidth": 26.5,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 159,
+                "width": "Regular",
+                "waistWidth": 26.6,
+                "minWeight": 155,
+                "maxWeight": 200
+            },
+            {
+                "length": 161,
+                "width": "Regular",
+                "waistWidth": 26.6,
+                "minWeight": 155,
+                "maxWeight": 200
+            },
+            {
+                "length": 164,
+                "width": "Regular",
+                "waistWidth": 26.8,
+                "minWeight": 155,
+                "maxWeight": 200
+            },
+        ],
+
+        "notes": (
+            "Natural Selection winning power predator in both directions. Travis took his Orca learnings and merged them with his elite high performance snowboard world freestyle tour dreams to come up with this supreme Orca freestyle evolution. "
+            "The long floaty Orca nose loves pow. A directional C2 contour rips resort, trenches hardpack carves and blasts off mountainous side hits. A brand new long floaty switch friendly power kink tail rides short powerful and poppy on hardpack but  floats like a dream through switch freestyle takeoffs and landings. " 
+            "The beloved Orca merges with magical T. Rice Pro and manifests a golden power beast."
+
+            "VOLUME SHIFTED, RIDE THIS BOARD 1-3 CM SHORTER THAN YOUR NORMAL BOARD."
+        )
+    },
+    {
+        "name": "T.rice Orca II",
+        "brand": "Lib Tech",
+        "gender": "mens",
+        "price": "749.99",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100403299_1.png?v=1789833576&width=800&height=800&crop=center",
+
+        "styles": ["freeride", "all-mountain"],
+        "skill": ["intermediate", "advanced"],
+
+        "terrain": [""],
+        "conditions": [""],
+        "feel": [""],
+        "traits": [""],
+
+        "shape": "Directional",
+        "profile": "Orca Directional C2x",
+        "flex": 7,
+
+        "sizes": [
+            {
+                "length": 138,
+                "width": "Regular",
+                "waistWidth": 24.7,
+                "minWeight": 90,
+                "maxWeight": 200
+            },
+            {
+                "length": 144,
+                "width": "Regular",
+                "waistWidth": 25,
+                "minWeight": 100,
+                "maxWeight": 200
+            },
+            {
+                "length": 147,
+                "width": "Regular",
+                "waistWidth": 25.2,
+                "minWeight": 110,
+                "maxWeight": 200
+            },
+            {
+                "length": 150,
+                "width": "Regular",
+                "waistWidth": 25.5,
+                "minWeight": 120,
+                "maxWeight": 200
+            },
+            {
+                "length": 153,
+                "width": "Regular",
+                "waistWidth": 26.7,
+                "minWeight": 130,
+                "maxWeight": 200
+            },
+            {
+                "length": 156,
+                "width": "Regular",
+                "waistWidth": 26.7,
+                "minWeight": 140,
+                "maxWeight": 200
+            },
+            {
+                "length": 159,
+                "width": "Regular",
+                "waistWidth": 26.7,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 162,
+                "width": "Regular",
+                "waistWidth": 26.9,
+                "minWeight": 160,
+                "maxWeight": 200
+            },
+        ],
+
+        "notes": (
+            "Not your gutless fish. Travis has juiced up this Jackson Hole resort slasher into an apex all terrain tech shred predator. A long floaty nose combined with a powerful poppy contact maximizing short radius “Whale Tail Technology”. " 
+            "A tight 7m trench gouging sidecut. Wide enough to allow you to really put it on a hardpack rail with no toe drag and float pillows like a dream but still narrow enough to be your daily driver all season long. Take it to AK, drop BC pillow stacks or blow minds at the home resort all season. A mammal to eat all fish. TR. Award winning!"
+
+            "VOLUME SHIFTED, RIDE THIS BOARD 3-6 CM SHORTER THAN YOUR NORMAL BOARD."
+        )
+    },
+    {
+        "name": "Apex Orca II",
+        "brand": "Lib Tech",
+        "gender": "mens",
+        "price": "1,299.99",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100403301_1.png?v=1789829629&width=800&height=800&crop=center",
+
+        "styles": ["all-mountain"],
+        "skill": ["intermediate", "advanced"],
+
+        "terrain": ["groomers", "steep", "off"],
+        "conditions": ["firm", "groomed", "powder"],
+        "feel": ["responsive", "agro", "balanced"],
+        "traits": ["stiff", "stable", "charger", "powder", "jumps"],
+
+        "shape": "Directional",
+        "profile": "Orca Directional C2x",
+        "flex": 7,
+
+        "sizes": [
+            {
+                "length": 150,
+                "width": "Regular",
+                "waistWidth": 25.5,
+                "minWeight": 130,
+                "maxWeight": 200
+            },
+            {
+                "length": 153,
+                "width": "Regular",
+                "waistWidth": 26.7,
+                "minWeight": 140,
+                "maxWeight": 200
+            },
+            {
+                "length": 156,
+                "width": "Regular",
+                "waistWidth": 26.7,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 159,
+                "width": "Regular",
+                "waistWidth": 26.7,
+                "minWeight": 155,
+                "maxWeight": 200
+            },
+        ],
+
+        "notes": (
+            "New! The ultimate apex Natural Selection winning, pow pillow blasting directional snowboard in pinnacle apex “Techno Pop” carbon technology performance construction. Travis took his beloved Orca and merged it with his elite high performance snowboard world freestyle tour dreams and multiplied them by Mike Olson’s technical composite wizardry to come up with this ultralight supreme Orca freestyle evolution. " 
+            "The long floaty Orca nose loves pow. A directional C2 contour rips resort, trenches hardpack, carves and blasts off mountainous side hits. The Orca’s unique powerful short radius camber tail provides power and control and maximum mobility and control in tight, steep technical terrain. Unidirectional carbon over 30° carbon mega X over magnesium fiber bands wrapping a recycled PET plastic bottles, Paulownia, and FSC® certified Aspen core. " 
+            "Eco sublimated bio beans top and rugged, fast sintered base. All this and the elimination of swing weight with new “Anti Matter” 3-D tips and tails... Our favorite twin power fish snowboard just went bionic."
+
+            "VOLUME SHIFTED, RIDE THIS BOARD 3-6 CM SHORTER THAN YOUR NORMAL BOARD."
+        )
     },
 
     # Salomon (26/27 images)
-    
-    # NB
     {
-        "gender": "mens",
-        "name": "Sleepwalker",
-        "brand": "Salomon",
-        "styles": ["park"],
-        "skill": ["beginner", "intermediate", "advanced"],
-        "shape": "true-twin",
-        "flex": 5,
-        "lengths": [148, 151, 153, 155, 158],
-        "price": "449",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100287400_1.png?v=1746804963",
-        "notes": "True twin that is ready for any rails, this board is mid stiff great entry level board into the sport as well"
-    },
-    {
-        "gender": "mens",
-        "name": "Huck Knife",
-        "brand": "Salomon",
-        "styles": ["park"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "true-twin",
-        "flex": 6,
-        "lengths": [148, 151, 153, 155, 158],
-        "price": "579.95",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100303307_1.png?v=1778699861",
-        "notes": "True twin that is ready for any rails, this board is mid stiff great entry level board into the sport as well"
-    },
-    {
-        "gender": "mens",
-        "name": "Huck Knife Pro",
-        "brand": "Salomon",
-        "styles": ["park"],
-        "skill": ["beginner", "intermediate", "advanced"],
-        "shape": "true-twin",
-        "flex": 7,
-        "lengths": [138, 143, 147, 151, 153, 155, 158],
-        "price": "679.95",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100303306_1.png?v=1778699095",
-        "notes": "True twin that is ready for any rails, this board is mid stiff great entry level board into the sport as well"
-    },
-    {
-        "gender": "mens",
-        "name": "Abstract",
-        "brand": "Salomon",
-        "styles": ["park"],
-        "skill": ["beginner", "intermediate", "advanced"],
-        "shape": "true-twin",
-        "flex": 5,
-        "lengths": [138, 143, 147, 151, 153, 155, 158],
-        "price": "549.95",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100303308_1.png?v=1778710493",
-        "notes": "True twin that is ready for any rails, this board is mid stiff great entry level board into the sport as well"
-    },
-    {
-        "gender": "mens",
-        "name": "Assasin",
-        "brand": "Salomon",
-        "styles": ["all-mountain"],
-        "skill": ["beginner", "intermediate", "advanced"],
-        "shape": "directional-twin",
-        "flex": 4,
-        "lengths": [144, 148, 152, 156, 160],
-        "price": "649.95",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100303301_1.png?v=1778690327",
-        "notes": "Matte color to avoid having a shark or a bannana printed on your board, a niche board that holds a lot of fun."
-    },
-    {
-        "gender": "mens",
-        "name": "Assasin Pro",
-        "brand": "Salomon",
-        "styles": ["all-mountain"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "directional-twin",
-        "flex": 4,
-        "lengths": [144, 148, 152, 156, 160],
-        "price": "699.95",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100303300_1.png?v=1778689126",
-        "notes": "."
-    },
-    {
-        "gender": "mens",
         "name": "Craft",
         "brand": "Salomon",
-        "styles": ["all-mountain"],
-        "skill": ["beginner", "intermediate", "advanced"],
-        "shape": "directional-twin",
-        "flex": 4,
-        "lengths": [150, 153, 155, 157, 158, 160, 162],
+        "gender": "mens",
         "price": "479.95",
         "image": "https://www.sportsbasement.com/cdn/shop/files/100303303_1.png?v=1778697728",
-        "notes": "."
+
+        "styles": ["all-mountain", "freeride", "park"],
+        "skill": ["intermediate", "advanced"],
+
+        "terrain": ["groomers", "park", "steep", "off"],
+        "conditions": ["firm", "groomed", "powder", "slush"],
+        "feel": ["playful", "balanced"],
+        "traits": ["soft", "stable", "powder", "butter", "rails", "jumps"],
+
+        "shape": "Directional-Twin",
+        "profile": "Rock Out Camber",
+        "flex": 4,
+
+        "sizes": [
+            {
+                "length": 150,
+                "width": "Regular",
+                "waistWidth": 24.8,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 153,
+                "width": "Regular",
+                "waistWidth": 25.1,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 155,
+                "width": "Regular",
+                "waistWidth": 25.3,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 157,
+                "width": "Wide",
+                "waistWidth": 26.3,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 158,
+                "width": "Regular",
+                "waistWidth": 25.5,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 160,
+                "width": "Wide",
+                "waistWidth": 26.4,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 162,
+                "width": "Wide",
+                "waistWidth": 26.6,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+        ],
+
+        "notes": (
+            "The Craft is a “do-it-all” freestyle board loaded with value for a wide variety of riding styles. This directional twin features cork sidewalls for dampening and a versatile all mountain shape, inherited from the Assassin, with Rock Out Camber to provide a freestyle feeling underfoot, easy turn initiation and effortless float in deep snow."
+        )
     },
     {
-        "gender": "mens",
+        "name": "Abstract",
+        "brand": "Salomon",
+        "gender": ["womens", "mens"],
+        "price": "549.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100303308_1.png?v=1778710493",
+
+        "styles": ["park"],
+        "skill": ["intermediate", "advanced"],
+
+        "terrain": ["groomers", "park"],
+        "conditions": ["firm", "groomed", "slush"],
+        "feel": ["playful"],
+        "traits": ["soft", "butters", "rails", "jumps"],
+
+        "shape": "True-Twin",
+        "profile": "Rock Out Camber",
+        "flex": 4,
+
+        "sizes": [
+            {
+                "length": 138,
+                "width": "Regular",
+                "waistWidth": 23.8,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 143,
+                "width": "Regular",
+                "waistWidth": 24,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 147,
+                "width": "Regular",
+                "waistWidth": 24.2,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 151,
+                "width": "Regular",
+                "waistWidth": 24.7,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 153,
+                "width": "Regular",
+                "waistWidth": 25,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 155,
+                "width": "Regular",
+                "waistWidth": 25.2,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 155,
+                "width": "Wide",
+                "waistWidth": 25.9,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 158,
+                "width": "Regular",
+                "waistWidth": 25.4,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 158,
+                "width": "Wide",
+                "waistWidth": 26.2,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 162,
+                "width": "Regular",
+                "waistWidth": 26.2,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+        ],
+
+        "notes": (
+            "The Abstract is a consolidation of years of freestyle board development and team feedback, designed to remove limitations on style and expression. Loaded with features, this mid-flexing unisex board is equipped with our most popular camber profile and sidecut pairing for versatility, pop, and playfulness in the park, streets, or wherever you ride."
+        )
+    },
+    {
         "name": "Dancehaul",
         "brand": "Salomon",
-        "styles": ["freeride"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "directional",
-        "flex": 4,
-        "lengths": [144, 148, 152, 156, 160],
+        "gender": ["mens", "womens"],
         "price": "549.95",
         "image": "https://www.sportsbasement.com/cdn/shop/files/100303302_1.png?v=1778697239",
-        "notes": "."
+
+        "styles": ["freeride", "all-mountain"],
+        "skill": ["intermediate", "advanced"],
+
+        "terrain": ["groomers", "park", "steep", "off", "everything"],
+        "conditions": ["firm", "groomed", "powder", "slush", "everything"],
+        "feel": ["playful", "responsive", "agro", "balanced"],
+        "traits": ["mid", "stable", "carving", "charger", "powder", "rails", "jumps"],
+
+        "shape": "Volume Shifted Directional",
+        "profile": "Rock Out Camber",
+        "flex": 5,
+
+        "sizes": [
+            {
+                "length": 139,
+                "width": "Regular",
+                "waistWidth": 24.3,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 147,
+                "width": "Regular",
+                "waistWidth": 24.7,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 152,
+                "width": "Regular",
+                "waistWidth": 26.4,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 154,
+                "width": "Regular",
+                "waistWidth": 26.6,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 157,
+                "width": "Regular",
+                "waistWidth": 26.9,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+        ],
+
+        "notes": (
+            "Turn up for the Dancehaul. This unisex board has a mountain of personality for every riding style. Extra width and a tapered directional shape transform ordinary to extraordinary with maximum agility in any snow scenario. Rock Out Camber with Popster Core and Ghost Basalt Stringers play as a reminder that freestyle can happen anywhere."
+        )
+    },
+    {
+        "name": "Huck Knife",
+        "brand": "Salomon",
+        "gender": "mens",
+        "price": "579.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100303307_1.png?v=1778699861",
+
+        "styles": ["park"],
+        "skill": ["intermediate", "advanced"],
+
+        "terrain": ["groomers", "park"],
+        "conditions": ["firm", "groomed", "slush"],
+        "feel": ["responsive", "agro"],
+        "traits": ["mid", "charger", "butter", "ice", "jumps"],
+
+        "shape": "True-Twin",
+        "profile": "Quad Camber",
+        "flex": 6,
+
+        "sizes": [
+            {
+                "length": 149,
+                "width": "Regular",
+                "waistWidth": 24.8,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 153,
+                "width": "Regular",
+                "waistWidth": 25.3,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 156,
+                "width": "Regular",
+                "waistWidth": 25.5,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 156,
+                "width": "Wide",
+                "waistWidth": 26.2,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 159,
+                "width": "Regular",
+                "waistWidth": 25.7,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 159,
+                "width": "Wide",
+                "waistWidth": 26.4,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 162,
+                "width": "Regular",
+                "waistWidth": 26,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+        ],
+
+        "notes": (
+            "Our flagship true-twin freestyle board, the Huck Knife, was built for jumps, transition, and rails using our most aggressive camber profile and paired with a versatile flex for precise maneuvers. A steeper nose and tail design provides snap, response, and swing weight reduction while a long list of tech enhances pop and stability at high speeds."
+        )
+    },
+    {
+        "name": "Assasin",
+        "brand": "Salomon",
+        "gender": "mens",
+        "price": "649.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100303301_1.png?v=1778690327",
+
+        "styles": ["all-mountain", "freeride", "park"],
+        "skill": ["intermediate", "advanced"],
+
+        "terrain": ["groomers", "park", "steep", "off", "everything"],
+        "conditions": ["firm", "groomed", "powder", "slush", "everything"],
+        "feel": ["playful", "responsive", "balanced"],
+        "traits": ["mid", "stable", "charger", "powder", "rails", "jumps"],
+
+        "shape": "Directional-Twin",
+        "profile": "Rock Out Camber",
+        "flex": 5,
+
+        "sizes": [
+            {
+                "length": 150,
+                "width": "Regular",
+                "waistWidth": 24.8,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 153,
+                "width": "Regular",
+                "waistWidth": 25.1,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 156,
+                "width": "Regular",
+                "waistWidth": 25.3,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 158,
+                "width": "Wide",
+                "waistWidth": 26.3,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 159,
+                "width": "Regular",
+                "waistWidth": 25.5,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 162,
+                "width": "Regular",
+                "waistWidth": 25.8,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 163,
+                "width": "Wide",
+                "waistWidth": 26.6,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 165,
+                "width": "Regular",
+                "waistWidth": 26,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+        ],
+
+        "notes":  (
+            "The Assassin was built fusing our best powder and freestyle shapes to create the ultimate one-board quiver. While staying true to its origin, the Assassin has evolved over the years with a longer nose and tail shape for enhanced performance in deeper snow, while maintaining its superior freestyle abilities in both the park and in the backcountry."
+        )
+    },
+    {
+        "name": "Huck Knife Pro",
+        "brand": "Salomon",
+        "gender": "mens",
+        "price": "679.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100303306_1.png?v=1778699095",
+
+        "styles": ["park"],
+        "skill": ["advanced"],
+
+        "terrain": ["groomers", "park"],
+        "conditions": ["firm", "groomed"],
+        "feel": ["responsive", "agro"],
+        "traits": ["stiff", "stable", "charger", "jumps"],
+
+        "shape": "True-Twin",
+        "profile": "Quad Camber",
+        "flex": 7,
+
+        "sizes": [
+            {
+                "length": 149,
+                "width": "Regular",
+                "waistWidth": 24.8,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 153,
+                "width": "Regular",
+                "waistWidth": 25.3,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 156,
+                "width": "Regular",
+                "waistWidth": 25.5,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 156,
+                "width": "Wide",
+                "waistWidth": 26.2,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 159,
+                "width": "Regular",
+                "waistWidth": 25.7,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 159,
+                "width": "Wide",
+                "waistWidth": 26.4,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+        ],
+
+        "notes": (
+            "The Huck Knife Pro is a high-performance freestyle board designed to meet the needs of our most elite park riders. This true twin features our most aggressive camber load with a steeper tip/tail for stability, snap, and response and comes loaded with tech like Damplifier Lite and Ghost Carbon Beams for enhanced park performance and reduced weight."
+        )
+    },
+    {
+        "name": "Assasin Pro",
+        "brand": "Salomon",
+        "gender": "mens",
+        "price": "699.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100303300_1.png?v=1778689126",
+
+        "styles": ["all-mountain", "freeride", "park"],
+        "skill": ["advanced"],
+
+        "terrain": ["groomers", "park", "steep", "off", "everything"],
+        "conditions": ["firm", "groomed", "powder", "slush", "everything"],
+        "feel": ["responsive", "agro", "balanced"],
+        "traits": ["stiff", "stable", "charger", "powder", "jumps"],
+
+        "shape": "Directional-Twin",
+        "profile": "Rock Out Camber",
+        "flex": 10,
+
+        "sizes": [
+            {
+                "length": 150,
+                "width": "Regular",
+                "waistWidth": 24.8,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 153,
+                "width": "Regular",
+                "waistWidth": 25.1,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 156,
+                "width": "Regular",
+                "waistWidth": 25.3,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 158,
+                "width": "Wide",
+                "waistWidth": 26.3,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 159,
+                "width": "Regular",
+                "waistWidth": 25.5,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 162,
+                "width": "Regular",
+                "waistWidth": 25.8,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 163,
+                "width": "Wide",
+                "waistWidth": 26.6,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+        ],
+
+        "notes": (
+            "Developed with our Pro team for the most demanding riding, the Assassin Pro features our lightest construction and Rock Out Camber for freestyle versatility and effortless float. A long list of tech like Ghost Carbon Beams, Gunslinger Sidewalls, and Popster Core offer a responsive flex and smooth ride for high performance riding in all conditions."
+        )
     },
 
     # Jones (26/27 images)
     {
-        "gender": ["mens"],
         "name": "Rally Cat",
         "brand": "Jones",
-        "styles": ["park", "all-mountain"],
-        "skill": ["beginner", "intermediate"],
-        "shape": "directional-twin",
-        "flex": 4,
-        "lengths": [151, 154, 156, 158, 161],
-        "wide_lengths": [155, 159, 162],
+        "gender": ["mens"],
         "price": "499.95",
         "image": "https://www.sportsbasement.com/cdn/shop/files/100308722_1.png?v=1779469529",
-        "notes": "."
+
+        "styles": ["park", "all-mountain", "freeride"],
+        "skill": ["beginner", "intermediate"],
+
+        "terrain": [""],
+        "conditions": [""],
+        "feel": [""],
+        "traits": [""],
+
+        "shape": "Directional-Twin",
+        "profile": "True Medium Camber",
+        "flex": 5,
+
+        "sizes": [
+            {
+                "length": 151,
+                "width": "Regular",
+                "waistWidth": 24.7,
+                "minWeight": 110,
+                "maxWeight": 160
+            },
+            {
+                "length": 154,
+                "width": "Regular",
+                "waistWidth": 25,
+                "minWeight": 120,
+                "maxWeight": 170
+            },
+            {
+                "length": 155,
+                "width": "Wide",
+                "waistWidth": 25.8,
+                "minWeight": 130,
+                "maxWeight": 180
+            },
+            {
+                "length": 156,
+                "width": "Regular",
+                "waistWidth": 25.2,
+                "minWeight": 130,
+                "maxWeight": 180
+            },
+            {
+                "length": 158,
+                "width": "Regular",
+                "waistWidth": 25.4,
+                "minWeight": 140,
+                "maxWeight": 190
+            },
+            {
+                "length": 159,
+                "width": "Wide",
+                "waistWidth": 26.3,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 161,
+                "width": "Regular",
+                "waistWidth": 25.7,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 162,
+                "width": "Wide",
+                "waistWidth": 26.5,
+                "minWeight": 160,
+                "maxWeight": 210
+            },
+            {
+                "length": 166,
+                "width": "Wide",
+                "waistWidth": 26.7,
+                "minWeight": 170,
+                "maxWeight": 220
+            },
+            {
+                "length": 170,
+                "width": "Wide",
+                "waistWidth": 26.9,
+                "minWeight": 170,
+                "maxWeight": 220
+            },
+        ],
+
+        "notes": (
+            "When every lap is full of creative potential, the Rally Cat is your key to unlocking it. This playful all-mountain board laces turns and bursts with pop thanks to a mellow camber profile and playful flex from nose to tail. Fast, nimble and addictively fun, the Rally Cat is the perfect resort companion that brings out the best of every rider's style, whatever their level."
+        )
     },
     {
-        "gender": ["mens"],
         "name": "Frontier 2.0",
         "brand": "Jones",
-        "styles": ["freeride"],
-        "skill": ["beginner", "intermediate"],
-        "shape": "directional",
-        "flex": 4,
-        "lengths": [150, 153, 156, 159, 162, 165],
-        "wide_lengths": [155, 158, 161, 164, 167],
+        "gender": ["mens"],
         "price": "549.95",
         "image": "https://www.sportsbasement.com/cdn/shop/files/100308719_1.png?v=1779463769",
-        "notes": "."
+
+        "styles": ["freeride", "all-mountain"],
+        "skill": ["beginner", "intermediate"],
+
+        "terrain": [""],
+        "conditions": [""],
+        "feel": [""],
+        "traits": [""],
+
+        "shape": "Directional",
+        "profile": "Freeride CamRock",
+        "flex": 5,
+
+        "sizes": [
+            {
+                "length": 150,
+                "width": "Regular",
+                "waistWidth": 24.6,
+                "minWeight": 110,
+                "maxWeight": 160
+            },
+            {
+                "length": 153,
+                "width": "Regular",
+                "waistWidth": 24.9,
+                "minWeight": 110,
+                "maxWeight": 160
+            },
+            {
+                "length": 155,
+                "width": "Wide",
+                "waistWidth": 26.3,
+                "minWeight": 120,
+                "maxWeight": 170
+            },
+            {
+                "length": 156,
+                "width": "Regular",
+                "waistWidth": 25.2,
+                "minWeight": 120,
+                "maxWeight": 170
+            },
+            {
+                "length": 158,
+                "width": "Wide",
+                "waistWidth": 26.5,
+                "minWeight": 140,
+                "maxWeight": 190
+            },
+            {
+                "length": 159,
+                "width": "Regular",
+                "waistWidth": 25.5,
+                "minWeight": 140,
+                "maxWeight": 190
+            },
+            {
+                "length": 161,
+                "width": "Wide",
+                "waistWidth": 26.7,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 162,
+                "width": "Regular",
+                "waistWidth": 25.8,
+                "minWeight": 160,
+                "maxWeight": 210
+            },
+            {
+                "length": 164,
+                "width": "Wide",
+                "waistWidth": 26.9,
+                "minWeight": 170,
+                "maxWeight": 220
+            },
+            {
+                "length": 165,
+                "width": "Regular",
+                "waistWidth": 26.1,
+                "minWeight": 170,
+                "maxWeight": 220
+            },
+            {
+                "length": 167,
+                "width": "Wide",
+                "waistWidth": 27.1,
+                "minWeight": 170,
+                "maxWeight": 220
+            },
+        ],
+
+        "notes": (
+            "Whether you're out in deep winter storms or lapping in the spring sun, the Frontier 2.0 shows up for every day of your season. Intuitive and predictable, it flows between turns, inspires confidence in variable terrain and rewards you with incredible float when the snow’s coming down hard. The Frontier 2.0 makes an ideal daily driver for riders who go out whatever the forecast, but saves its best for deep days."
+        )
     },
     {
-        "gender": ["mens"],
         "name": "Storm Wolf",
         "brand": "Jones",
-        "styles": ["freeride"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "directional",
-        "flex": 8,
-        "lengths": [154, 158, 162],
+        "gender": ["mens"],
         "price": "699.95",
         "image": "https://www.sportsbasement.com/cdn/shop/files/100308712_1.png?v=1779401974",
-        "notes": "."
+
+        "styles": ["freeride"],
+        "skill": ["intermediate", "advanced"],
+
+        "shape": "directional",
+        "profile": "",
+        "flex": 8,
+
+        "notes": (
+            ""
+        )
     },
     {
-        "gender": ["mens"],
         "name": "Storm Chaser",
         "brand": "Jones",
-        "styles": ["freeride"],
-        "skill": ["advanced"],
-        "shape": "directional",
-        "flex": 6,
-        "lengths": [142, 147, 152, 157],
+        "gender": ["mens"],
         "price": "729.95",
         "image": "https://www.sportsbasement.com/cdn/shop/files/100308711_1.png?v=1779399040",
-        "notes": "."
-    },
-    {
-        "gender": ["mens"],
-        "name": "Free Carver 6000",
-        "brand": "Jones",
-        "styles": ["carving"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "directional",
-        "flex": 6,
-        "lengths": [150, 154, 158, 162],
-        "wide_lengths": [150, 154, 158],
-        "price": "699.95",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100308715_1.png?v=1779405784",
-        "notes": "."
-    },
-    {
-        "gender": ["mens"],
-        "name": "Free Carver 9000",
-        "brand": "Jones",
-        "styles": ["carving"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "directional",
-        "flex": 8,
-        "lengths": [152, 156, 160, 164],
-        "wide_lengths": [152, 156],
-        "price": "699.95",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100308733_1.png?v=1779406817",
-        "notes": "."
-    },
-    {
-        "gender": ["mens"],
-        "name": "Howler",
-        "brand": "Jones",
-        "styles": ["freeride", "park"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "directional",
-        "flex": 8,
-        "lengths": [152, 155, 158, 161, 164],
-        "wide_lengths": [157, 160, 163],
-        "price": "699.95",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100308718_1.png?v=1779462047",
-        "notes": "."
-    },
-    {
-        "gender": ["mens"],
-        "name": "Mountain Twin Pro",
-        "brand": "Jones",
-        "styles": ["all-mountain"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "directional-twin",
-        "flex": 8,
-        "lengths": [154, 157, 160, 163],
-        "wide_lengths": [156, 159, 162, 165],
-        "price": "729.95",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100308720_1.png?v=1779466234",
-        "notes": "."
-    },
-    {
-        "gender": ["mens"],
-        "name": "Hovercraft 2.0",
-        "brand": "Jones",
-        "styles": ["freeride"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "directional",
-        "flex": 6,
-        "lengths": [144, 148, 152, 156, 160, 164],
-        "price": "649.95",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100291901.Hovercraft2.0.1.png?v=1766013699",
-        "notes": "."
-    },
-    {
-        "gender": ["mens"],
-        "name": "Stratos",
-        "brand": "Jones",
-        "styles": ["freeride", "all-mountain"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "directional",
-        "flex": 6,
-        "lengths": [149, 153, 156, 159, 162],
-        "wide_lengths": [154, 158, 161, 164],
-        "price": "679.95",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100291897.Stratos.1.png?v=1766000848",
-        "notes": "."
-    },
-    {
-        "gender": ["mens"],
-        "name": "Flagship",
-        "brand": "Jones",
-        "styles": ["freeride"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "directional",
-        "flex": 8,
-        "lengths": [151, 154, 158, 161, 164, 167, 172],
-        "wide_lengths": [156, 159, 162, 165, 169],
-        "price": "749.95",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100308717_1.png?v=1779458790",
-        "notes": "."
-    },
-    {
-        "gender": ["mens"],
-        "name": "Flagship pro",
-        "brand": "Jones",
+
         "styles": ["freeride"],
         "skill": ["advanced"],
+
         "shape": "directional",
-        "flex": 10,
-        "lengths": [154, 158, 161, 164],
-        "wide_lengths": [159, 162, 165],
+        "profile": "",
+        "flex": 6,
+
+        "notes": (
+            ""
+        )
+    },
+    {
+        "name": "Free Carver 6000",
+        "brand": "Jones",
+        "gender": ["mens"],
+        "price": "699.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100308715_1.png?v=1779405784",
+
+        "styles": ["carving"],
+        "skill": ["intermediate", "advanced"],
+
+        "shape": "directional",
+        "profile": "",
+        "flex": 6,
+
+        "notes": (
+            ""
+        )
+    },
+    {
+        "name": "Free Carver 9000",
+        "brand": "Jones",
+        "gender": ["mens"],
+        "price": "699.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100308733_1.png?v=1779406817",
+
+        "styles": ["carving"],
+        "skill": ["intermediate", "advanced"],
+
+        "shape": "directional",
+        "profile": "",
+        "flex": 8,
+
+        "notes": (
+            ""
+        )
+    },
+    {
+        "name": "Howler",
+        "brand": "Jones",
+        "gender": ["mens"],
+        "price": "699.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100308718_1.png?v=1779462047",
+
+        "styles": ["freeride", "park"],
+        "skill": ["intermediate", "advanced"],
+
+        "shape": "directional",
+        "profile": "",
+        "flex": 8,
+
+        "notes": (
+            ""
+        )
+    },
+    {
+        "name": "Mountain Twin Pro",
+        "brand": "Jones",
+        "gender": ["mens"],
+        "price": "729.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100308720_1.png?v=1779466234",
+
+        "styles": ["all-mountain"],
+        "skill": ["intermediate", "advanced"],
+
+        "shape": "directional-twin",
+        "profile": "",
+        "flex": 8,
+
+        "notes": (
+            ""
+        )
+    },
+    {
+        "name": "Hovercraft 2.0",
+        "brand": "Jones",
+        "gender": ["mens"],
+        "price": "649.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100291901.Hovercraft2.0.1.png?v=1766013699",
+
+        "styles": ["freeride"],
+        "skill": ["intermediate", "advanced"],
+
+        "shape": "directional",
+        "profile": "",
+        "flex": 6,
+
+        "notes": (
+            ""
+        )
+    },
+    {
+        "name": "Stratos",
+        "brand": "Jones",
+        "gender": ["mens"],
+        "price": "679.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100291897.Stratos.1.png?v=1766000848",
+
+        "styles": ["freeride", "all-mountain"],
+        "skill": ["intermediate", "advanced"],
+
+        "shape": "directional",
+        "profile": "",
+        "flex": 6,
+
+        "notes": (
+            ""
+        )
+    },
+    {
+        "name": "Flagship",
+        "brand": "Jones",
+        "gender": ["mens"],
+        "price": "749.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100308717_1.png?v=1779458790",
+
+        "styles": ["freeride"],
+        "skill": ["intermediate", "advanced"],
+
+        "shape": "directional",
+        "profile": "",
+        "flex": 8,
+
+
+        "notes": (
+            ""
+        )
+    },
+    {
+        "name": "Flagship pro",
+        "brand": "Jones",
+        "gender": ["mens"],
         "price": "949.95",
         "image": "https://www.sportsbasement.com/cdn/shop/files/100308716_1.png?v=1779460684",
-        "notes": "."
+
+        "styles": ["freeride"],
+        "skill": ["advanced"],
+
+        "shape": "directional",
+        "profile": "",
+        "flex": 10,
+
+
+        "notes": (
+            ""
+        )
     },
 
     # WOMENS JONES OPTIONS
     {
-        "gender": ["womens"],
         "name": "Howler",
         "brand": "Jones",
-        "styles": ["freeride", "park"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "directional",
-        "flex": 8,
-        "lengths": [142, 145, 148, 151],
+        "gender": ["womens"],
         "price": "699.95",
         "image": "https://www.sportsbasement.com/cdn/shop/files/100308726_1.png?v=1779488948",
-        "notes": "."
+
+        "styles": ["freeride", "park"],
+        "skill": ["intermediate", "advanced"],
+
+        "shape": "directional",
+        "profile": "",
+        "flex": 8,
+
+        "notes": (
+            ""
+        )
     },
     {
-        "gender": ["womens"],
         "name": "Rally Cat",
         "brand": "Jones",
-        "styles": ["freeride"],
-        "skill": ["beginner", "intermediate", "advanced"],
-        "shape": "directional-twin",
-        "flex": 4,
-        "lengths": [139, 142, 145, 148, 151, 154],
+        "gender": ["womens"],
         "price": "499.95",
         "image": "https://www.sportsbasement.com/cdn/shop/files/100308730_1.png?v=1779747357",
-        "notes": "."
+
+        "styles": ["freeride"],
+        "skill": ["beginner", "intermediate", "advanced"],
+
+        "shape": "directional-twin",
+        "profile": "",
+        "flex": 4,
+
+        "notes": (
+            ""
+        )
     },
     {
         "gender": ["womens"],
         "name": "Twin Sister",
         "brand": "Jones",
-        "styles": ["freeride", "all-mountain", "park"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "directional-twin",
-        "flex": 6,
-        "lengths": [140, 143, 146, 149, 152, 155],
         "price": "599.95",
         "image": "https://www.sportsbasement.com/cdn/shop/files/100308729_1.png?v=1779748198",
-        "notes": "."
+
+        "styles": ["freeride", "all-mountain", "park"],
+        "skill": ["intermediate", "advanced"],
+
+        "shape": "directional-twin",
+        "profile": "",
+        "flex": 6,
+
+        "notes": (
+            ""
+        )
     },
     {
-        "gender": ["womens"],
         "name": "Stratos",
         "brand": "Jones",
-        "styles": ["freeride", "carving"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "directional",
-        "flex": 7,
-        "lengths": [154, 158, 161, 164],
+        "gender": ["womens"],
         "price": "679.95",
         "image": "https://www.sportsbasement.com/cdn/shop/files/100308726_1.png?v=1779488948",
-        "notes": "."
+
+        "styles": ["freeride", "carving"],
+        "skill": ["intermediate", "advanced"],
+
+        "shape": "directional",
+        "profile": "",
+        "flex": 7,
+        
+
+        "notes": (
+            ""
+        )
     },
     {
-        "gender": ["womens"],
         "name": "Dream Weaver 2.0",
         "brand": "Jones",
-        "styles": ["freeride"],
-        "skill": ["beginner", "intermediate"],
-        "shape": "directional",
-        "flex": 4,
-        "lengths": [139, 142, 145, 148, 151, 154],
+        "gender": ["womens"],
         "price": "549.95",
         "image": "https://www.sportsbasement.com/cdn/shop/files/100308727_1.png?v=1779489749",
-        "notes": "."
+
+        "styles": ["freeride"],
+        "skill": ["beginner", "intermediate"],
+
+        "shape": "directional",
+        "profile": "",
+        "flex": 4,
+        
+
+        "notes": (
+            ""
+        )
     },
     {
-        "gender": ["womens"],
         "name": "Airheart 2.0",
         "brand": "Jones",
-        "styles": ["all-mountain", "park"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "directional",
-        "flex": 8,
-        "lengths": [143, 146, 149, 152, 155],
+        "gender": ["womens"],
         "price": "649.95",
         "image": "https://www.sportsbasement.com/cdn/shop/files/100291911.WsAirheart2.1.png?v=1765996662",
-        "notes": "."
+
+        "styles": ["all-mountain", "park"],
+        "skill": ["intermediate", "advanced"],
+
+        "shape": "directional",
+        "profile": "",
+        "flex": 8,
+
+        "notes": (
+            ""
+        )
     },
     {
-        "gender": ["womens"],
         "name": "Flagship",
         "brand": "Jones",
-        "styles": ["freeride"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "directional",
-        "flex": 8,
-        "lengths": [143, 146, 149, 152, 155],
+        "gender": ["womens"],
         "price": "749.95",
         "image": "https://www.sportsbasement.com/cdn/shop/files/100308725_1.png?v=1779487050",
-        "notes": "."
+
+        "styles": ["freeride"],
+        "skill": ["intermediate", "advanced"],
+
+        "shape": "directional",
+        "profile": "",
+        "flex": 8,
+        
+        "notes": (
+            ""
+        )
     },
     
     # Burton
     {
-        "gender": ["mens"],
         "name": "Family Tree Hometown Hero Earth",
         "brand": "Burton",
-        "styles": ["all-mountain", "freeride"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "directional",
-        "flex": 6,
-        "lengths": [144, 148, 152, 156, 160],
-        "wide_lengths": [156, 160, 165],
+        "gender": ["mens", "womens"],
         "price": "679.95",
         "image": "https://www.sportsbasement.com/cdn/shop/files/100304029_ERTH_1.png?v=1781281322",
-        "notes": "."
+
+        "styles": ["all-mountain", "freeride"],
+        "skill": ["intermediate", "advanced"],
+
+        "shape": "directional",
+        "profile": "",
+        "flex": 6,
+
+ 
+        "notes": (
+            ""
+        )
     },
     {
-        "gender": ["mens", "womens"],
         "name": "Process Good Dog",
         "brand": "Burton",
-        "styles": ["all-mountain"],
-        "skill": ["beginner", "intermediate"],
-        "shape": "true-twin",
-        "flex": 3,
-        "lengths": [143, 146, 149, 152, 155, 157, 159, 162],
-        "wide_lengths": [152, 155, 157, 159, 162, 165],
+        "gender": ["mens", "womens"],
         "price": "549.95",
         "image": "https://www.sportsbasement.com/cdn/shop/files/100304034_GDDG_1.png?v=1781291799",
-        "notes": "."
-    },
-    {
-        "gender": ["mens"],
-        "name": "Good Company Alien",
-        "brand": "Burton",
-        "styles": ["park"],
-        "skill": ["Intermediate", "advanceed"],
-        "shape": "true-twin",
-        "flex": 4,
-        "lengths": [148, 152, 155, 159],
-        "wide_lengths": [155, 159],
-        "price": "449.95",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100304031_ALN_1.png?v=1781286322",
-        "notes": "."
-    },
-    {
-        "gender": ["mens"],
-        "name": "Custom Camber Faded",
-        "brand": "Burton",
-        "styles": ["all-mountain"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "directional",
-        "flex": 7,
-        "lengths": [150, 154, 165, 158, 162],
-        "wide_lengths": [154, 158, 162, 166],
-        "price": "679.95",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100286226_FDD_1.png?v=1781201022",
-        "notes": "."
-    },
-    {
-        "gender": ["mens"],
-        "name": "Custom X",
-        "brand": "Burton",
-        "styles": ["all-mountain"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "directional",
-        "flex": 8,
-        "lengths": [150, 154, 165, 158, 162],
-        "wide_lengths": [154, 158, 162, 166],
-        "price": "679.95",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100304033_ETCH_1.png?v=1781288203",
-        "notes": "."
-    },
-    {
-        "gender": ["mens", "womens"],
-        "name": "Spellbinder",
-        "brand": "Burton",
+
         "styles": ["all-mountain"],
         "skill": ["beginner", "intermediate"],
-        "shape": "directional",
+
+        "shape": "true-twin",
+        "profile": "",
         "flex": 3,
-        "lengths": [139, 144, 147, 150, 153, 156, 158],
-        "wide_lengths": [156, 159, 162, 165],
+
+        "notes": (
+            ""
+        )
+    },
+    {
+        "name": "Good Company Alien",
+        "brand": "Burton",
+        "gender": ["mens"],
+        "price": "449.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100304031_ALN_1.png?v=1781286322",
+
+        "styles": ["park"],
+        "skill": ["Intermediate", "advanceed"],
+
+        "shape": "true-twin",
+        "profile": "",
+        "flex": 4,
+        
+
+        "notes": (
+            ""
+        )
+    },
+    {
+        "name": "Custom Camber Faded",
+        "brand": "Burton",
+        "gender": ["mens"],
+        "price": "679.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100286226_FDD_1.png?v=1781201022",
+
+        "styles": ["all-mountain"],
+        "skill": ["intermediate", "advanced"],
+
+        "shape": "directional",
+        "profile": "",
+        "flex": 7,
+        
+
+        "notes": (
+            ""
+        )
+    },
+    {
+        "name": "Custom X",
+        "brand": "Burton",
+        "gender": ["mens"],
+        "price": "679.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100304033_ETCH_1.png?v=1781288203",
+
+        "styles": ["all-mountain"],
+        "skill": ["intermediate", "advanced"],
+
+        "shape": "directional",
+        "profile": "",
+        "flex": 8,
+        
+        "notes": (
+            ""
+        )
+    },
+    {
+        "name": "Spellbinder",
+        "brand": "Burton",
+        "gender": ["mens", "womens"],
         "price": "449.95",
         "image": "https://www.sportsbasement.com/cdn/shop/files/100304030_SPNT_1.png?v=1781282768",
-        "notes": "."
+
+        "styles": ["all-mountain"],
+        "skill": ["beginner", "intermediate"],
+
+        "shape": "directional",
+        "profile": "",
+        "flex": 3,
+    
+        "notes": (
+            ""
+        )
     },
     {
-        "gender": ["mens"],
         "name": "Cultivator",
         "brand": "Burton",
-        "styles": ["all-mountain", "park"],
-        "skill": ["beginner"],
-        "shape": "true-twin",
-        "flex": 2,
-        "lengths": [145, 150, 155, 160],
-        "wide_lengths": [155, 160],
+        "gender": ["mens"],
         "price": "399.95",
         "image": "https://www.sportsbasement.com/cdn/shop/files/100304032_DMST_1.png?v=1781279864",
-        "notes": "."
+
+        "styles": ["all-mountain", "park"],
+        "skill": ["beginner"],
+
+        "shape": "true-twin",
+        "profile": "",
+        "flex": 2,
+
+        "notes": (
+            ""
+        )
     },
     {
-        "gender": ["mens"],
         "name": "Process Bad Dog",
         "brand": "Burton",
-        "styles": ["all-mountain", "park"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "true-twin",
-        "flex": 4,
-        "lengths": [143, 146, 149, 152, 155, 158, 159, 162],
-        "wide_lengths": [152, 155, 157, 159, 162, 165],
+        "gender": ["mens"],
         "price": "549.95",
         "image": "https://www.sportsbasement.com/cdn/shop/files/100304034_BDDG_1.png?v=1781291847",
-        "notes": "."
+
+        "styles": ["all-mountain", "park"],
+        "skill": ["intermediate", "advanced"],
+
+        "shape": "true-twin",
+        "profile": "",
+        "flex": 4,
+
+        "notes": (
+            ""
+        )
     },
     # Read this one in store
     {
-        "gender": ["womens"],
         "name": "Womens Yeasayer Camber",
         "brand": "Burton",
-        "styles": ["all-mountain"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "true-twin",
-        "flex": 4,
-        "lengths": [140, 144, 148, 152],
+        "gender": ["womens"],
         "price": "529.95",
         "image": "https://www.sportsbasement.com/cdn/shop/files/100304036_PAWS_1.png?v=1781566581",
-        "notes": "."
+
+        "styles": ["all-mountain"],
+        "skill": ["intermediate", "advanced"],
+
+        "shape": "true-twin",
+        "profile": "",
+        "flex": 4,
+        
+
+        "notes": (
+            ""
+        )
     },
     {
-        "gender": ["womens"],
         "name": "Womens Feelgood",
         "brand": "Burton",
-        "styles": ["all-mountain"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "directional",
-        "flex": 6,
-        "lengths": [142, 146, 149, 152],
+        "gender": ["womens"],
         "price": "649.95",
         "image": "https://www.sportsbasement.com/cdn/shop/files/100304035_TTRP_1.png?v=1781565321",
-        "notes": "."
-    },
-    {
-        "gender": ["womens"],
-        "name": "Womens Feelgood Flying V",
-        "brand": "Burton",
+
         "styles": ["all-mountain"],
         "skill": ["intermediate", "advanced"],
+
         "shape": "directional",
-        "flex": 5,
-        "lengths": [142, 146, 149, 152],
-        "price": "649.95",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100286228_FTRK_1.png?v=1750432453",
-        "notes": "."
+        "profile": "",
+        "flex": 6,
+
+        "notes": (
+            ""
+        )
     },
     {
-        # Identity
-        "name": "",
-        "brand": "",
-        "gender": [""],
-        "price": "",
-        "image": "",
-
-        # Riding Style
-        "styles": [""],
-        "skill": [""],
-
-        # Riding Characteristics
-        "terrain": [""],
-        "conditions": [""],
-        "feel": [""],
-        "traits": [""],
-
-        "shape": "",
-        "profile": "",
-        "flex": ,
-
-        # Sizing
-        "sizes": [
-            {
-                "length": ,
-                "width": "",
-                "waistWidth": ,
-                "minWeight": ,
-                "maxWeight": 
-            },
-            {
-                "length": ,
-                "width": "",
-                "waistWidth": ,
-                "minWeight": ,
-                "maxWeight": 
-            },
-            {
-                "length": ,
-                "width": "",
-                "waistWidth": ,
-                "minWeight": ,
-                "maxWeight": 
-            },
-        ],
-
-        "notes": (
-       )
-    }
-    {
-        # Identity
-        "name": "",
-        "brand": "",
-        "gender": [""],
-        "price": "",
-        "image": "",
-
-        # Riding Style
-        "styles": [""],
-        "skill": [""],
-
-        # Riding Characteristics
-        "terrain": [""],
-        "conditions": [""],
-        "feel": [""],
-        "traits": [""],
-
-        "shape": "",
-        "profile": "",
-        "flex": ,
-
-        # Sizing
-        "sizes": [
-            {
-                "length": ,
-                "width": "",
-                "waistWidth": ,
-                "minWeight": ,
-                "maxWeight": 
-            },
-            {
-                "length": ,
-                "width": "",
-                "waistWidth": ,
-                "minWeight": ,
-                "maxWeight": 
-            },
-            {
-                "length": ,
-                "width": "",
-                "waistWidth": ,
-                "minWeight": ,
-                "maxWeight": 
-            },
-        ],
-
-        "notes": (
-       )
-    }
-    {
+        "name": "Womens Feelgood Flying V",
+        "brand": "Burton",
         "gender": ["womens"],
+        "price": "649.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100286228_FTRK_1.png?v=1750432453",
+
+        "styles": ["all-mountain"],
+        "skill": ["intermediate", "advanced"],
+
+        "shape": "directional",
+        "profile": "",
+        "flex": 5,
+        
+        "notes": (
+            ""
+        )
+    },
+    {
         "name": "Cultivator",
         "brand": "Burton",
-        "styles": ["all-mountain", "park"],
-        "skill": ["beginner"],
-        "shape": "true-twin",
-        "flex": 2,
-        "lengths": [135, 140, 145, 150, 155, 160],
-        "wide_lengths": [155, 160, 165],
+        "gender": ["womens"],
         "price": "399.95",
         "image": "https://www.burton.com/cdn/shop/files/311741148Q_1.webp?v=1783957378&width=620",
-        "notes": "."
+
+        "styles": ["all-mountain", "park"],
+        "skill": ["beginner"],
+
+        "shape": "true-twin",
+        "profile": "",
+        "flex": 2,
+
+        "notes": (
+            ""
+        )
     }
 ]

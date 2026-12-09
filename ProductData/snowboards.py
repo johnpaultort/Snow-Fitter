@@ -1,6 +1,7 @@
 import json
 
 SNOWBOARDS = [
+# This is going to be organized by price point so the cheapest to the most expensive.
 
     # Bataleon
         # Mens Snowboards
@@ -22,8 +23,8 @@ SNOWBOARDS = [
         "feel": ["balanced"],
         "traits": ["soft", "butter", "rails", "jumps"],
 
-        "shape": "directional-twin",
-        "profile": "camber",
+        "shape": "Directional-Twin",
+        "profile": "Camber",
         "flex": 5,
 
         # Sizing
@@ -100,13 +101,14 @@ SNOWBOARDS = [
         )
     },
     {
-        "gender": ["mens"],
+
         "name": "Evil Twin",
         "brand": "Bataleon",
+        "gender": ["mens"],
         "price": "589.95",
         "image": "https://www.sportsbasement.com/cdn/shop/files/100309164_1.png?v=1780606727",
                 
-        "styles": ["park"],
+        "styles": ["park", "all-mountain"],
         "skill": ["beginner", "intermediate", "advanced"],
 
         "terrain": ["groomers", "park"],
@@ -114,8 +116,8 @@ SNOWBOARDS = [
         "feel": ["playful", "balanced"],
         "traits": ["butters", "rails", "jumps"],
 
-        "shape": "true-twin",
-        "profile": "camber",
+        "shape": "True-Twin",
+        "profile": "Camber",
         "flex": 5,
 
         "sizes": [
@@ -164,94 +166,94 @@ SNOWBOARDS = [
         ],
         "notes": "Our flagship twin tip, and for good reason. The Bataleon Evil Twin is the perfect go-anywhere, do-anything freestyle board for the entire mountain; take it to the jib zone, take it to the medium line, seek out every single sidehit on the mountain… it literally does it all. Purpose-built to give you everything you need in a park board, the Evil Twin features our 3D tips and tails, our patented Triple Base Technology design, a carbon-fiber SuperTube™ for pop and response, and super-durable, vibration-damping urethane FlexWalls™."
     },
+    {
+
+        "name": "Tornado X Beyond Medals",
+        "brand": "Bataleon",
+        "gender": ["mens"],
+        "price": "649.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100404924_1.png?v=1792118160&width=800&height=800&crop=center",
+                
+        "styles": ["all-mountain", "freeride", "park"],
+        "skill": ["intermediate", "advanced"],
+
+        "terrain": ["groomers", "park", "steep", "off", "everything"],
+        "conditions": ["firm", "groomed", "powder", "slush", "everything"],
+        "feel": ["responsive", "agro", "balanced"],
+        "traits": ["stiff", "stable", "powder", "charger", "jumps"],
+
+        "shape": "Directional-Twin",
+        "profile": "Medium Camber",
+        "flex": 8,
+
+        "sizes": [
+            {
+                "length": 153,
+                "width": "Regular",
+                "waistWidth": 25.1,
+                "minWeight": 131,
+                "maxWeight": 175
+            },
+            {
+                "length": 156,
+                "width": "Regular",
+                "waistWidth": 25.4,
+                "minWeight": 144,
+                "maxWeight": 188
+            },
+            {
+                "length": 159,
+                "width": "Regular",
+                "waistWidth": 25.6,
+                "minWeight": 157,
+                "maxWeight": 201
+            },
+            {
+                "length": 160,
+                "width": "Wide",
+                "waistWidth": 26.8,
+                "minWeight": 177,
+                "maxWeight": 221
+            },
+            {
+                "length": 162,
+                "width": "Regular",
+                "waistWidth": 26.0,
+                "minWeight": 170,
+                "maxWeight": 214
+            },
+            {
+                "length": 164,
+                "width": "Wide",
+                "waistWidth": 27.2,
+                "minWeight": 195,
+                "maxWeight": 239
+            }
+        ],
+        "notes": (
+            "Developed with pro rider Tor Lundström, the all-new Bataleon Tornado is built for advanced to expert-level snowboarders. This directional twin fuses freeride power with freestyle agility, featuring SideKick™ tips, designed to lift contact points for smoother carving and effortless powder float. "
+            "At the same time, the MultiSync™ sidecut delivers elite edge hold on any terrain. At Tor’s request, we finished this model with a premium 7000-grade sintered base for maximum speed, making this quiver killer ready to beast in all conditions."
+        ) 
+    },
     
 # Bataleon
     # Women Bataleon
     {
-        "gender": "womens",
-        "name": "Push Up",
-        "brand": "Bataleon",
-        "price": "539.95",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100309165_1.png?v=1780611235",
-
-        "styles": ["all-mountain", "park", "freeride"],
-        "skill": ["beginner", "intermediate", "advanced"],
-
-        "terrain": ["everything"],
-        "conditions": ["everything"],
-        "feel": ["playful", "responsive", "agro", "balanced"],
-        "traits": ["mid", "butters", "jumps", "rails"],
-
-        "shape": "directional-twin",
-        "profile": "Medium Camber",
-        "flex": 4,
-        
-        "sizes": [
-            {
-                "length": 138,
-                "width": "Regular",
-                "waistWidth": 23.4,
-                "minWeight": 78,
-                "maxWeight": 122
-            },
-            {
-                "length": 140,
-                "width": "Regular",
-                "waistWidth": 23.6,
-                "minWeight": 82,
-                "maxWeight": 126
-            },
-            {
-                "length": 143,
-                "width": "Regular",
-                "waistWidth": 23.8,
-                "minWeight": 89,
-                "maxWeight": 133
-            },
-            {
-                "length": 146,
-                "width": "Regular",
-                "waistWidth": 24.0,
-                "minWeight": 95,
-                "maxWeight": 139
-            },
-            {
-                "length": 149,
-                "width": "Regular",
-                "waistWidth": 24.2,
-                "minWeight": 102,
-                "maxWeight": 146
-            },
-            {
-                "length": 152,
-                "width": "Regular",
-                "waistWidth": 24.4,
-                "minWeight": 113,
-                "maxWeight": 157
-            },
-        ],
-
-        "notes": (
-        "The Push Up is a premium women’s snowboard engineered for ultimate versatility. Featuring advanced 3D shaping and a playful mid-soft flex, it effortlessly transitions from floating in deep powder to carving on fresh groomers. " 
-        "Combine this with our Carbon SuperTubes™ to ensure a lively feel, and the Push Up is the advanced snowboarder’s ultimate companion to conquer the entire mountain, whether you’re weaving through trees, floating in deep snow, or hitting features."
-        )  
-    },
-    {
-        "gender": "womens",
         "name": "Feelbetter",
         "brand": "Bataleon",
+        "gender": "womens",
         "price": "489.95",
         "image": "https://www.sportsbasement.com/cdn/shop/files/100309166_1.png?v=1780612053",
 
-        "styles": ["park"],
+        "styles": ["park", "all-mountain"],
         "skill": ["beginner", "intermediate"],
 
-        "terrain": [""],
-        "conditions": [""],
-        "feel": [""],
-        "traits": [""],
+        "terrain": ["groomers", "park"],
+        "conditions": ["everything"],
+        "feel": ["playful", "balanced"],
+        "traits": ["soft", "butters", "rails", "jumps"],
 
-        "shape": "directional-twin",
+        "shape": "Directional-Twin",
         "profile": "Medium Camber",
         "flex": 3,
         
@@ -306,152 +308,873 @@ SNOWBOARDS = [
             "Whether you’re cruising groomers or hitting your first park laps, this snowboard was designed to elevate your riding experience and put a smile on your face every time you strap in."
         )
     },
+    {
+        "name": "Push Up",
+        "brand": "Bataleon",
+        "gender": "womens",
+        "price": "539.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100309165_1.png?v=1780611235",
+
+        "styles": ["all-mountain", "park", "freeride"],
+        "skill": ["beginner", "intermediate", "advanced"],
+
+        "terrain": ["everything"],
+        "conditions": ["everything"],
+        "feel": ["playful", "responsive", "agro", "balanced"],
+        "traits": ["mid", "butters", "jumps", "rails"],
+
+        "shape": "Directional-Twin",
+        "profile": "Medium Camber",
+        "flex": 4,
+        
+        "sizes": [
+            {
+                "length": 138,
+                "width": "Regular",
+                "waistWidth": 23.4,
+                "minWeight": 78,
+                "maxWeight": 122
+            },
+            {
+                "length": 140,
+                "width": "Regular",
+                "waistWidth": 23.6,
+                "minWeight": 82,
+                "maxWeight": 126
+            },
+            {
+                "length": 143,
+                "width": "Regular",
+                "waistWidth": 23.8,
+                "minWeight": 89,
+                "maxWeight": 133
+            },
+            {
+                "length": 146,
+                "width": "Regular",
+                "waistWidth": 24.0,
+                "minWeight": 95,
+                "maxWeight": 139
+            },
+            {
+                "length": 149,
+                "width": "Regular",
+                "waistWidth": 24.2,
+                "minWeight": 102,
+                "maxWeight": 146
+            },
+            {
+                "length": 152,
+                "width": "Regular",
+                "waistWidth": 24.4,
+                "minWeight": 113,
+                "maxWeight": 157
+            },
+        ],
+
+        "notes": (
+        "The Push Up is a premium women’s snowboard engineered for ultimate versatility. Featuring advanced 3D shaping and a playful mid-soft flex, it effortlessly transitions from floating in deep powder to carving on fresh groomers. " 
+        "Combine this with our Carbon SuperTubes™ to ensure a lively feel, and the Push Up is the advanced snowboarder’s ultimate companion to conquer the entire mountain, whether you’re weaving through trees, floating in deep snow, or hitting features."
+        )  
+    },
 
     # Capita
         # Mens
     {
-        "gender": "mens",
-        "name": "Resort Twin",
+        "name": "Sidewinder",
         "brand": "Capita",
-        "styles": ["park", "resort"],
+        "gender": "mens",
+        "price": "549.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100303362-ONE-2.png?v=1778612047",
+
+        "styles": ["all-mountain"],
         "skill": ["intermediate", "advanced"],
-        "shape": "true-twin",
-        "flex": 5,
-        "lengths": [152, 154, 156, 158, 160],
-        "wide_lengths": [155, 158],
-        "price": "599.95",
+
+        "terrain": ["groomers", "steeps", "off"],
+        "conditions": ["firm", "groomed", "powder", "slush", "everything"],
+        "feel": ["responsive", "balanced"],
+        "traits": ["mid", "stable", "carving", "jumps"],
+
+        "shape": "Directional",
+        "profile": "Alpine V3 Directional (Hybrid Camber)",
+        "flex": 5.5,
+        
         "sizes": [
             {
-                "length": ,
-                "width": "",
-                "waistWidth": ,
-                "minWeight": ,
-                "maxWeight": 
+                "length": 153,
+                "width": "Regular",
+                "waistWidth": 25.4,
+                "minWeight": 120,
+                "maxWeight": 180 
             },
             {
-                "length": ,
-                "width": "",
-                "waistWidth": ,
-                "minWeight": ,
-                "maxWeight": 
+                "length": 156,
+                "width": "Regular",
+                "waistWidth": 25.6,
+                "minWeight": 130,
+                "maxWeight": 190 
             },
             {
-                "length": ,
-                "width": "",
-                "waistWidth": ,
-                "minWeight": ,
-                "maxWeight": 
+                "length": 159,
+                "width": "Regular",
+                "waistWidth": 25.8,
+                "minWeight": 145,
+                "maxWeight": 205
             },
             {
-                "length": ,
-                "width": "",
-                "waistWidth": ,
-                "minWeight": ,
-                "maxWeight": 
+                "length": 162,
+                "width": "Regular",
+                "waistWidth": 26,
+                "minWeight": 155,
+                "maxWeight": 215
             },
         ],
-        "notes": ""
+
+        "notes": (
+            "Cut deep. Lay low. Lock in."
+            "The Sidewinder is your resort missile, purpose-built for carving trenches with surgical precision. With a directional shape, powerful posi-camber profile, and a torsional flex tuned to respond. This board begs to be laid on edge—and rewards riders who know how to drive."
+            "Whether you're railing corduroy at dawn or hunting groomers at dusk, the Sidewinder is your new tool for arc-making glory. Featuring a robust and dependable construction, the all-new Sidewinder proves that high performance and high value can coexist in a price-accessible carving machine." 
+            "Elongated blend curves enable easy turn entry, while the tapered silhouette and articulated tail provide powerful exits—the Sidewinder will empower you to stalk the mountain and strike at will."
+        )
+    },
+    {
+        "name": "D.O.A.",
+        "brand": "Capita",
+        "gender": "mens",
+        "price": "599.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100303361-ONE-1.png?v=1778605725",
+        "image_wide": "https://www.sportsbasement.com/cdn/shop/files/100303377-ONE-1.png?v=1778607418",
+
+
+        "styles": ["all-mountain", "park"],
+        "skill": ["beginner", "intermediate", "advanced"],
+
+        "terrain": ["groomers", "park", "everything"],
+        "conditions": ["firm", "groomed", "slush"],
+        "feel": ["playful", "balanced"],
+        "traits": ["mid", "stable", "ice", "butter", "rails", "jumps"],
+
+        "shape": "True-Twin",
+        "profile": "Resort V1 + Flat Kick Tech (Hybrid Camber)",
+        "flex": 5.5,
+
+        "sizes": [
+            {
+                "length": 148,
+                "width": "Regular",
+                "waistWidth": 24.4,
+                "minWeight": 90,
+                "maxWeight": 150
+            },
+            {
+                "length": 150,
+                "width": "Regular",
+                "waistWidth": 24.6,
+                "minWeight": 100,
+                "maxWeight": 150
+            },
+            {
+                "length": 151,
+                "width": "Wide",
+                "waistWidth": 25.5,
+                "minWeight": 110,
+                "maxWeight": 150
+            },
+            {
+                "length": 152,
+                "width": "Regular",
+                "waistWidth": 24.8,
+                "minWeight": 110,
+                "maxWeight": 150
+            },
+            {
+                "length": 153,
+                "width": "Wide",
+                "waistWidth": 25.7,
+                "minWeight": 120,
+                "maxWeight": 180
+            },
+            {
+                "length": 154,
+                "width": "Regular",
+                "waistWidth": 25,
+                "minWeight": 120,
+                "maxWeight": 180
+            },
+            {
+                "length": 155,
+                "width": "Wide",
+                "waistWidth": 25.8,
+                "minWeight": 130,
+                "maxWeight": 190
+            },
+            {
+                "length": 156,
+                "width": "Regular",
+                "waistWidth": 25.2,
+                "minWeight": 130,
+                "maxWeight": 190
+            },
+            {
+                "length": 157,
+                "width": "Wide",
+                "waistWidth": 26,
+                "minWeight": 140,
+                "maxWeight": 200
+            },
+            {
+                "length": 158,
+                "width": "Regular",
+                "waistWidth": 25.4,
+                "minWeight": 140,
+                "maxWeight": 200
+            },
+            {
+                "length": 159,
+                "width": "Wide",
+                "waistWidth": 26.1,
+                "minWeight": 150,
+                "maxWeight": 210
+            },
+            {
+                "length": 160,
+                "width": "Regular",
+                "waistWidth": 25.7,
+                "minWeight": 160,
+                "maxWeight": 220
+            },
+            {
+                "length": 161,
+                "width": "Wide",
+                "waistWidth": 26.2,
+                "minWeight": 160,
+                "maxWeight": 220
+            },
+            {
+                "length": 162,
+                "width": "Regular",
+                "waistWidth": 25.9,
+                "minWeight": 180,
+                "maxWeight": 240
+            },
+            {
+                "length": 163,
+                "width": "Wide",
+                "waistWidth": 26.3,
+                "minWeight": 170,
+                "maxWeight": 235
+            },
+            {
+                "length": 164,
+                "width": "Regular",
+                "waistWidth": 26.1,
+                "minWeight": 190,
+                "maxWeight": 245
+            },
+        ],
+
+
+        "notes": (
+            "The Defenders of Awesome is so mind-bogglingly award-winning that if it entered the intergalactic snowboarding Olympics, it would effortlessly bag a gold in every parallel dimension. " 
+            "It's not just our top-selling snowboard; it's the snowboard that doubles as a sentient being, offering sage advice on the meaning of snowboarding and the universe.The D.O.A. achieves its iconic and award-winning performance through a lightweight, durable, and poppy P2 Superlight™ Core. "
+            "The D.O.A.’s Hybrid Holy-Sheet™ is directly interwoven with Carbon Boosters for a precise, featherweight construction."
+        )
+    },
+    {
+        "name": "Resort Twin",
+        "brand": "Capita",
+        "gender": "mens",
+        "price": "599.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100303371-ONE.png?v=1779917790&width=800&height=800&crop=center", 
+
+
+        "styles": ["park", "all-mountain"],
+        "skill": ["intermediate", "advanced"],
+
+        "terrain": ["groomers", "park"],
+        "conditions": ["firm", "groomed", "slush"],
+        "feel": ["playful", "responsive", "agro", "balanced"],
+        "traits": ["mid", "stable", "ice", "rails", "jumps"],
+
+        "shape": "True-Twin",
+        "profile": "Resort V2 Directional + Flat Kick Tech (Hybrid Camber)",
+        "flex": 5,
+
+        
+        "sizes": [
+            {
+                "length": 152,
+                "width": "Regular",
+                "waistWidth": 25,
+                "minWeight": 110,
+                "maxWeight": 170
+            },
+            {
+                "length": 154,
+                "width": "Regular",
+                "waistWidth": 25.5,
+                "minWeight": 120,
+                "maxWeight": 180
+            },
+            {
+                "length": 156,
+                "width": "Regular",
+                "waistWidth": 25.8,
+                "minWeight": 130,
+                "maxWeight": 190
+            },
+            {
+                "length": 158,
+                "width": "Regular",
+                "waistWidth": 26,
+                "minWeight": 140,
+                "maxWeight": 200
+            },
+            {
+                "length": 160,
+                "width": "Regular",
+                "waistWidth": 26.2,
+                "minWeight": 150,
+                "maxWeight": 210
+            },
+            {
+                "length": 155,
+                "width": "Wide",
+                "waistWidth": 26.1,
+                "minWeight": 130,
+                "maxWeight": 190
+            },
+            {
+                "length": 158,
+                "width": "Wide",
+                "waistWidth": 26.5,
+                "minWeight": 140,
+                "maxWeight": 200
+            },
+        ],
+        "notes": (
+            "The Spring Break Resort Twin aligns the unique vibe of Spring Break tropical snowboarding with a proper twin freestyle shape aimed at the masses. "
+            "With waist-widths more in-line with conventional freestyle and resort snowboards and an iconic twin silhouette respectful of its big brother, the S.B. Powder Twin, these are your everyday resort shreds for fans of Spring Break."
+        )
+    },
+    {
+        "name": "Kazu Kokubo Pro",
+        "brand": "Capita",
+        "gender": "mens",
+        "price": "679.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100303369-ONE-1.png?v=1779749673",
+        "image_wide": "https://www.sportsbasement.com/cdn/shop/files/100303359-ONE-1.png?v=1778597250",
+
+        "terrain": ["groomers", "steep", "off"],
+        "conditions": ["groomed", "powder"],
+        "feel": ["agro", "responsive"],
+        "traits": ["stiff", "stable", "powder", "jumps"],
+
+        "styles": ["freeride", "all-mountain"],
+        "skill": ["intermediate", "advanced"],
+
+        "shape": "Directional",
+        "profile": "Resort V3 Directional (Hybrid Camber)",
+        "flex": 6.5,
+
+        "sizes": [
+            {
+                "length": 151,
+                "width": "Regular",
+                "waistWidth": 25.1,
+                "minWeight": 100,
+                "maxWeight": 150
+            },
+            {
+                "length": 154,
+                "width": "Regular",
+                "waistWidth": 25.3,
+                "minWeight": 100,
+                "maxWeight": 160
+            },
+            {
+                "length": 155,
+                "width": "Wide",
+                "waistWidth": 26.3,
+                "minWeight": 110,
+                "maxWeight": 170
+            },
+            {
+                "length": 157,
+                "width": "Regular",
+                "waistWidth": 25.5,
+                "minWeight": 130,
+                "maxWeight": 190
+            },
+            {
+                "length": 158,
+                "width": "Wide",
+                "waistWidth": 26.5,
+                "minWeight": 130,
+                "maxWeight": 190
+            },
+            {
+                "length": 160,
+                "width": "Regular",
+                "waistWidth": 25.7,
+                "minWeight": 140,
+                "maxWeight": 200
+            },
+            {
+                "length": 161,
+                "width": "Wide",
+                "waistWidth": 26.7,
+                "minWeight": 150,
+                "maxWeight": 210
+            },
+            {
+                "length": 164,
+                "width": "Wide",
+                "waistWidth": 26.9,
+                "minWeight": 170,
+                "maxWeight": 230
+            },
+        ],
+
+        "notes": (
+            "Fast and powerful, this is the switchblade of powder boards. The redesigned Kazu Kokubo Pro comes in a compact chassis with a powder nose and a slightly tapered tail, making this award-winning series quick and maneuverable. " 
+            "This versatility is perfect for side-country powder mornings that transition to resort riding after you’ve tracked your secret stash. And, while it’s a lofty goal, this board is your first step towards trying to emulate Kazu’s legendary riding style." 
+            "Quick and maneuverable, the Kazu Pro’s lightweight power and pop comes from its Panda Hover Core™, CarbonFlax™ Amplifiers and a HolySheet™ Tri/Bi fiberglass configuration. Upgraded for 2026, the Kazu Kokubo Pro is now powered by a tougher Hyper-Drive™ ADV XT base with factory-direct Moonshot Omni-Tune™."
+        )
     },
     {
         "gender": "mens",
         "name": "Mercury",
         "brand": "Capita",
-        "styles": ["all-mountain", "freeride"],
-        "skill": ["beginner", "intermediate", "advanced"],
-        "shape": "directional",
-        "flex": 6.5,
-        "lengths": [147, 150, 153, 155, 157, 159, 161],
-        "wide_lengths": [156, 158, 160, 162],
         "price": "699.95",
         "image": "https://www.sportsbasement.com/cdn/shop/files/100303367-ONE-1.png?v=1778714939",
+                
+        "styles": ["all-mountain", "freeride"],
+        "skill": ["intermediate", "advanced"],
+
+        "terrain": ["groomers", "park", "steep", "off", "everything"],
+        "conditions": ["everything", "firm", "groomed", "slush", "powder"],
+        "feel": ["responsive", "agro", "balanced"],
+        "traits": ["stiff", "stable", "powder", "jumps"],
+
+        "shape": "Directional",
+        "profile": "Resort V2 Directional + Flat Kick Tech",
+        "flex": 6.5,
+
         "sizes": [
             {
-                "length": ,
-                "width": "",
-                "waistWidth": ,
-                "minWeight": ,
-                "maxWeight": 
+                "length": 147,
+                "width": "Regular",
+                "waistWidth": 24.9,
+                "minWeight": 80,
+                "maxWeight": 140
             },
             {
-                "length": ,
-                "width": "",
-                "waistWidth": ,
-                "minWeight": ,
-                "maxWeight": 
+                "length": 150,
+                "width": "Regular",
+                "waistWidth": 25.1,
+                "minWeight": 90,
+                "maxWeight": 150
             },
             {
-                "length": ,
-                "width": "",
-                "waistWidth": ,
-                "minWeight": ,
-                "maxWeight": 
+                "length": 153,
+                "width": "Regular",
+                "waistWidth": 25.3,
+                "minWeight": 100,
+                "maxWeight": 160
             },
             {
-                "length": ,
-                "width": "",
-                "waistWidth": ,
-                "minWeight": ,
-                "maxWeight": 
+                "length": 155,
+                "width": "Regular",
+                "waistWidth": 25.5,
+                "minWeight": 120,
+                "maxWeight": 180
             },
+            {
+                "length": 156,
+                "width": "Wide",
+                "waistWidth": 26.1,
+                "minWeight": 120,
+                "maxWeight": 180
+            },
+            {
+                "length": 157,
+                "width": "Regular",
+                "waistWidth": 25.7,
+                "minWeight": 130,
+                "maxWeight": 190
+            },
+            {
+                "length": 158,
+                "width": "Wide",
+                "waistWidth": 26.3,
+                "minWeight": 130,
+                "maxWeight": 190
+            },
+            {
+                "length": 159,
+                "width": "Regular",
+                "waistWidth": 25.9,
+                "minWeight": 140,
+                "maxWeight": 200
+            },
+            {
+                "length": 160,
+                "width": "Wide",
+                "waistWidth": 26.5,
+                "minWeight": 140,
+                "maxWeight": 200
+            },
+            {
+                "length": 161,
+                "width": "Regular",
+                "waistWidth": 26.1,
+                "minWeight": 160,
+                "maxWeight": 220
+            },
+            {
+                "length": 162,
+                "width": "Wide",
+                "waistWidth": 26.7,
+                "minWeight": 150,
+                "maxWeight": 210
+            }
         ],
-        "notes": ""
+
+        "notes": (
+            "The Mercury is your ticket to dominating every possible situation. This award-winning series is renowned for its remarkable all-terrain versatility, excelling in powder, kickers, side hits, and park laps. "
+            "With this board at your disposal, you won't need to obsessively check the weather report because it's ready to handle any condition and terrain you throw its way. "
+            "The Mercury is designed for power when you want it and float when you need it. Featuring a Hover Core™, CarbonFlax™ Amplifiers and a HolySheet™ Tri/Bi fiberglass configuration, the Mercury’s durability and ollie power reign supreme."
+        )
     },
     {
-        "gender": "mens",
-        "name": "Mega Merc",
+        "name": "Matriarch",
         "brand": "Capita",
-        "price": "999.95",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100303357-ONE-1.png?v=1778537175",
-
+        "gender": "mens",
+        "price": "729.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100303365-ONE-1.png?v=1778648036",
 
         "styles": ["all-mountain", "freeride"],
         "skill": ["intermediate", "advanced"],
 
-        "shape": "directional",
-        "flex": 7,
-                
-        "terrain": [""],
-        "conditions": [""],
-        "feel": [""],
-        "traits": [""],
+        "terrain": ["groomers", "steep", "off"],
+        "conditions": ["firm", "groomed", "powder", "slush", "everything"],
+        "feel": ["responsive", "agro", "balanced"],
+        "traits": ["stiff", "stable", "carving", "powder", "ice", "jumps"],
 
-        "shape": "directional",
-        "profile": "",
+        "shape": "Directional",
+        "profile": "Alpine V4 Directional (Traditional Camber)",
+        "flex": 7,
+
+        "sizes": [
+            {
+                "length": 155,
+                "width": "Regular",
+                "waistWidth": 25.2,
+                "minWeight": 130,
+                "maxWeight": 190
+            },
+            {
+                "length": 157,
+                "width": "Wide",
+                "waistWidth": 26.3,
+                "minWeight": 140,
+                "maxWeight": 200
+            },
+            {
+                "length": 158,
+                "width": "Regular",
+                "waistWidth": 25.7,
+                "minWeight": 140,
+                "maxWeight": 200
+            },
+            {
+                "length": 160,
+                "width": "Wide",
+                "waistWidth": 26.5,
+                "minWeight": 150,
+                "maxWeight": 210
+            },
+            {
+                "length": 161,
+                "width": "Regular",
+                "waistWidth": 25.9,
+                "minWeight": 150,
+                "maxWeight": 210
+            },
+        ],
+
+
+        "notes": (
+            "Unlock aspirational precision and natural terrain flow with The Matriarch—a snowboard shaped by the mind of Torstein Horgmo. This directional cambered offering is built for riders who see the mountain not just for what it is, but for what it could be: a place where freestyle creativity meets the expanse of backcountry possibilities. " 
+            "With explosive pop, dynamic control, and effortless float, The Matriarch thrives on natural features and diverse snowpack. From backcountry transitions to in-bound powder laps and variable all-mountain conditions, it blurs the line between instinct and intention—inviting riders to draw their own lines with power, style, and purpose. " 
+            "Inspired by the transition from park to powder through a shared freestyle and freeriding mindset—The Matriarch provides the ability to slay the local park and stand confident at the drop-in at Natural Selection™. Introducing the new Transcend Core™ and Fairmat™ carbon amplifiers, this lightweight and agile chassis offers maximum control and versatility through varied conditions."
+        )
+    },
+    {
+        "name": "Black Snowboard of Death",
+        "brand": "Capita",
+        "gender": "mens",
+        "price": "749.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100303363-ONE-1.png?v=1778616675",
+
+        "styles": ["all-mountain", "freeride"],
+        "skill": ["intermediate", "advanced"],
+
+        "terrain": ["groomers", "steep", "off"],
+        "conditions": ["firm", "groomed", "powder"],
+        "feel": ["responsive", "agro", "balanced"],
+        "traits": ["stiff", "stable", "carving", "charger", "ice"],
+
+        "shape": "Directional",
+        "profile": "Alpine V1 Directional + Flat Kick tech (Hybrid Camber)",
+        "flex": 6.5,
+
+        "sizes": [
+            {
+                "length": 156,
+                "width": "Regular",
+                "waistWidth": 25.6,
+                "minWeight": 130,
+                "maxWeight": 190
+            },
+            {
+                "length": 157,
+                "width": "Wide",
+                "waistWidth": 26.4,
+                "minWeight": 140,
+                "maxWeight": 200
+            },
+            {
+                "length": 159,
+                "width": "Regular",
+                "waistWidth": 25.9,
+                "minWeight": 140,
+                "maxWeight": 200
+            },
+            {
+                "length": 161,
+                "width": "Wide",
+                "waistWidth": 26.7,
+                "minWeight": 150,
+                "maxWeight": 210
+            },
+            {
+                "length": 162,
+                "width": "Regular",
+                "waistWidth": 26.2,
+                "minWeight": 150,
+                "maxWeight": 210
+            },
+            {
+                "length": 165,
+                "width": "Wide",
+                "waistWidth": 27,
+                "minWeight": 160,
+                "maxWeight": 220
+            },
+            {
+                "length": 169,
+                "width": "Wide",
+                "waistWidth": 27.4,
+                "minWeight": 170,
+                "maxWeight": 230
+            },
+        ],
+
+        "notes": (
+            "The Black Snowboard of Death has achieved legendary status as an all-terrain slayer, boasting an impressive collection of accolades. Over the last 25 years, it has undergone constant evolution and modification in the relentless pursuit of perfection. The one constant amidst these changes has been its iconic name. "
+            "Featuring a finely balanced directional shape and high-powered construction, this custom-designed rocketship offers exceptional control, enabling riders to elevate their skills and navigate varying terrain and changing conditions with confidence."
+
+            "This iconic CAPiTA series is packed with technology—integrating a Thermopolymer Hover Core™ with Carbon Fleece Power Shields™ and Carbonflax™ Amplifiers for a high-powered construction which allows for incredible control."
+        )
+    },
+    {
+        "name": "Super D.O.A.",
+        "brand": "Capita",
+        "gender": "mens",
+        "price": "799.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100303359-ONE-1.png?v=1778597250",
+
+        "styles": ["all-mountain"],
+        "skill": ["intermediate", "advanced"],
+
+        "terrain": ["groomers"],
+        "conditions": ["groomed", "firm", "slush"],
+        "feel": ["responsive", "agro", "balanced"],
+        "traits": ["stiff", "stable", "ice", "jumps"],
+
+        "shape": "True-Twin",
+        "profile": "Resort V1 + Flat Kick Tech (Hybrid Camber)",
+        "flex": 6,
+
+        "sizes": [
+            {
+                "length": 152,
+                "width": "Regular",
+                "waistWidth": 24.8,
+                "minWeight": 110,
+                "maxWeight": 150
+            },
+            {
+                "length": 154,
+                "width": "Regular",
+                "waistWidth": 25,
+                "minWeight": 120,
+                "maxWeight": 180
+            },
+            {
+                "length": 155,
+                "width": "Wide",
+                "waistWidth": 26,
+                "minWeight": 130,
+                "maxWeight": 190
+            },
+            {
+                "length": 156,
+                "width": "Regular",
+                "waistWidth": 25.2,
+                "minWeight": 130,
+                "maxWeight": 190
+            },
+            {
+                "length": 157,
+                "width": "Wide",
+                "waistWidth": 26.2,
+                "minWeight": 140,
+                "maxWeight": 200
+            },
+            {
+                "length": 158,
+                "width": "Regular",
+                "waistWidth": 25.4,
+                "minWeight": 140,
+                "maxWeight": 200
+            },
+            {
+                "length": 159,
+                "width": "Wide",
+                "waistWidth": 26.4,
+                "minWeight": 140,
+                "maxWeight": 200
+            },
+            {
+                "length": 160,
+                "width": "Regular",
+                "waistWidth": 25.6,
+                "minWeight": 160,
+                "maxWeight": 220
+            },
+            {
+                "length": 161,
+                "width": "Wide",
+                "waistWidth": 26.6,
+                "minWeight": 160,
+                "maxWeight": 220
+            },
+            {
+                "length": 163,
+                "width": "Wide",
+                "waistWidth": 26.8,
+                "minWeight": 170,
+                "maxWeight": 230
+            },
+        ],
+
+        "notes": (
+            "This game-changing, turbocharged wonder of the slopes has absorbed the shaping and camber theory of one of the most beloved snowboards in the galaxy and cranked up the construction to do not panic levels."
+
+            "Designed for the intermediate to advanced all-terrain resort rider seeking the award-winning geometry of the D.O.A. series in a lighter, more energetic, and responsive chassis, the SUPER D.O.A. isn't just any snowboard; it's a hyperdrive equipped, improbability-fueled snow-surfing machine that can help you go faster, and edge quicker."
+
+            "Ultra-premium, lightweight, powerful and fast, the SUPER D.O.A. is built with a featherweight Hybrid HolySheet™ Tri/Tri SuperCarbon™ configuration combined with a HyperDrive™ ADV XT base with factory-direct Moonshot Omni-Tune™ taking this already coveted series to new heights. " 
+            "Retaining award-winning perimeter geometry, the SUPER D.O.A. features an all-new Thermopolymer Starship Core with re-engineered 3D contouring, further enhancing its performance and versatility."
+        )
+    },
+    {
+        "name": "Mega Merc",
+        "brand": "Capita",
+        "gender": "mens",
+        "price": "999.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100303357-ONE-1.png?v=1778537175",
+
+        "styles": ["all-mountain", "freeride"],
+        "skill": ["advanced"],
+                
+        "terrain": ["groomers", "steep", "off"],
+        "conditions": ["powder", "firm", "groomed"],
+        "feel": ["responsive", "agro", "balanced"],
+        "traits": ["stiff", "stable", "charger", "powder", "jumps"],
+
+        "shape": "Directional",
+        "profile": "Resort V2 Directional + Flat Kick Tech (Hybrid Camber)",
         "flex": 7,
         
         
         "sizes": [
             {
-                "length": ,
-                "width": "",
-                "waistWidth": ,
-                "minWeight": ,
-                "maxWeight": 
+                "length": 153,
+                "width": "Regular",
+                "waistWidth": 25.3,
+                "minWeight": 100,
+                "maxWeight": 160
             },
             {
-                "length": ,
-                "width": "",
-                "waistWidth": ,
-                "minWeight": ,
-                "maxWeight": 
+                "length": 155,
+                "width": "Regular",
+                "waistWidth": 25.5,
+                "minWeight": 120,
+                "maxWeight": 180
             },
             {
-                "length": ,
-                "width": "",
-                "waistWidth": ,
-                "minWeight": ,
-                "maxWeight": 
+                "length": 156,
+                "width": "Wide",
+                "waistWidth": 26.1,
+                "minWeight": 120,
+                "maxWeight": 180
             },
             {
-                "length": ,
-                "width": "",
-                "waistWidth": ,
-                "minWeight": ,
-                "maxWeight": 
+                "length": 157,
+                "width": "Regular",
+                "waistWidth": 25.7,
+                "minWeight": 130,
+                "maxWeight": 190
+            },
+            {
+                "length": 158,
+                "width": "Wide",
+                "waistWidth": 26.3,
+                "minWeight": 130,
+                "maxWeight": 190
+            },
+            {
+                "length": 159,
+                "width": "Regular",
+                "waistWidth": 25.9,
+                "minWeight": 140,
+                "maxWeight": 200
+            },
+            {
+                "length": 160,
+                "width": "Wide",
+                "waistWidth": 26.5,
+                "minWeight": 140,
+                "maxWeight": 200
+            },
+            {
+                "length": 161,
+                "width": "Regular",
+                "waistWidth": 26.1,
+                "minWeight": 160,
+                "maxWeight": 220
             },
         ],
         
-        "notes": "Capitas staple in my opinion, cannot go wrong with this board as it does everything great."
+        "notes": (
+            "Behold! The consummate anytime, any-place, all-terrain, snow-slaying device; The MEGA MERC. Inspired by the on-slope versatility of the Mercury series, the MEGA MERC mimics its proven technical design lines while packing a powerful punch of serious construction upgrades. " 
+            "Designed for power when you want it, and float when you need it, the MEGA MERC is the ultimate, ultra-premium, shred-anything snowboard you can trust to handle it all."
+
+            "Ultralight and ultra-versatile, the Mega Merc harnesses its 3D Thermopolymer Starship Core™ with an all-new Hybrid Holy-Sheet™ Tri/Tri MEGACARBON™ configuration and MEGADRIVE™ XT base for unparalleled all-mountain performance."
+        )
     },
     {
         # Identity
@@ -459,242 +1182,257 @@ SNOWBOARDS = [
         "brand": "Capita",
         "gender": ["mens"],
         "price": "1,199.95",
-        "image": "",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100303355-ONE-2.png?v=1778531228&width=800&height=800&crop=center",
 
         # Riding Style
-        "styles": [""],
-        "skill": [""],
+        "styles": ["all-mountain", "freeride"],
+        "skill": ["advanced"],
 
-        # Riding Characteristics
-        "terrain": [""],
-        "conditions": [""],
-        "feel": [""],
-        "traits": [""],
+        "terrain": ["groomers", "steep", "off"],
+        "conditions": ["firm", "groomed", "powder"],
+        "feel": ["responsive", "agro", "balanced"],
+        "traits": ["stiff", "stable", "carving", "charger", "powder", "ice"],
 
-        "shape": "",
-        "profile": "",
-        "flex": ,
+        "shape": "Directional",
+        "profile": "Alpine V1 Directional + Flat Kick Tech (Hybrid Camber)",
+        "flex": 6.5,
 
         # Sizing
         "sizes": [
             {
-                "length": ,
-                "width": "",
-                "waistWidth": ,
-                "minWeight": ,
-                "maxWeight": 
+                "length": 156,
+                "width": "Regular",
+                "waistWidth": 25.6,
+                "minWeight": 130,
+                "maxWeight": 190
             },
             {
-                "length": ,
-                "width": "",
-                "waistWidth": ,
-                "minWeight": ,
-                "maxWeight": 
+                "length": 157,
+                "width": "Wide",
+                "waistWidth": 26.4,
+                "minWeight": 140,
+                "maxWeight": 200
             },
             {
-                "length": ,
-                "width": "",
-                "waistWidth": ,
-                "minWeight": ,
-                "maxWeight": 
+                "length": 159,
+                "width": "Regular",
+                "waistWidth": 25.9,
+                "minWeight": 140,
+                "maxWeight": 200
+            },
+            {
+                "length": 161,
+                "width": "Wide",
+                "waistWidth": 26.7,
+                "minWeight": 150,
+                "maxWeight": 210
+            },
+            {
+                "length": 162,
+                "width": "Regular",
+                "waistWidth": 26.2,
+                "minWeight": 150,
+                "maxWeight": 210
+            },
+            {
+                "length": 165,
+                "width": "Wide",
+                "waistWidth": 27,
+                "minWeight": 160,
+                "maxWeight": 220
+            },
+            {
+                "length": 169,
+                "width": "Wide",
+                "waistWidth": 27.4,
+                "minWeight": 170,
+                "maxWeight": 230
             },
         ],
 
         "notes": (
+            "Inspired by the legacy of the Black Snowboard of Death, yet custom designed for an unmatched ultralight and powerful performing ride, we present the MEGA DEATH — a high-end, high-tech freeride machine unlike anything else. " 
+            "The MEGA DEATH is quite simply the board that everyone wants, but not everyone will get to have. A truly versatile, high-performance freeride machine – ready to charge anything you dare point down."
+
+            "The Mega Death is a series unlike anything else. Ultra-premium and ultra-featherweight, this series features the pinnacle of technical advancements from The MotherShip™. " 
+            "This beast of a board will propel you to unimaginable speeds with its Thermopolymer Starship Core™ wrapped in Pure Megacarbon™ and MEGADRIVE™ XT base with factory-direct Moonshot Omni Tune™ stone grind."
        )
-    }
-    {
-        "gender": "mens",
-        "name": "Mega Death",
-        "brand": "Capita",
-        "styles": ["all-mountain", "freeride"],
-        "skill": ["advanced"],
-        "shape": "directional",
-        "flex": 6.5,
-        "lengths": [156, 159, 162],
-        "wide_lengths": [157, 161, 165, 169],
-        "price": "1,199.95",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100303355-ONE-2.png?v=1778531228",
-        "notes": ""
-    },
-    {
-        "gender": "mens",
-        "name": "Kazu Kokubo Pro",
-        "brand": "Capita",
-        "styles": ["freeride", "all-mountain"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "directional",
-        "flex": 6.5,
-        "lengths": [151, 154, 157, 160],
-        "wide_lengths": [155, 158, 161, 164],
-        "price": "679.95",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100303369-ONE-1.png?v=1779749673",
-        "image_wide": "https://www.sportsbasement.com/cdn/shop/files/100303359-ONE-1.png?v=1778597250",
-        "notes": ""
-    },
-    {
-        "gender": "mens",
-        "name": "D.O.A.",
-        "brand": "Capita",
-        "styles": ["all-mountain"],
-        "skill": ["beginner", "intermediate", "advanced"],
-        "shape": "true-twin",
-        "flex": 5.5,
-        "lengths": [148, 150, 152, 154, 156, 158, 160, 162, 164],
-        "wide_lengths": [153, 155, 157, 159, 161],
-        "price": "599.95",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100303361-ONE-1.png?v=1778605725",
-        "image_wide": "https://www.sportsbasement.com/cdn/shop/files/100303377-ONE-1.png?v=1778607418",
-        "notes": ""
-    },
-    {
-        "gender": "mens",
-        "name": "Super D.O.A.",
-        "brand": "Capita",
-        "styles": ["all-mountain"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "true-twin",
-        "flex": 5.5,
-        "lengths": [152, 154, 156, 158, 160],
-        "wide_lengths": [155, 157, 159, 161, 163],
-        "price": "599.95",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100303359-ONE-1.png?v=1778597250",
-        "notes": ""
-    },
-    {
-        "gender": "mens",
-        "name": "Sidewinder",
-        "brand": "Capita",
-        "styles": ["all-mountain"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "true-twin",
-        "flex": 5.5,
-        "lengths": [148, 150, 152, 154, 156, 158, 160],
-        "price": "549.95",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100303362-ONE-2.png?v=1778612047",
-        "notes": ""
-    },
-    {
-        "gender": "mens",
-        "name": "Black Snowboard of Death",
-        "brand": "Capita",
-        "styles": ["all-mountain", "freeride"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "directional",
-        "flex": 6.5,
-        "lengths": [156, 159, 162],
-        "wide_lengths": [157, 161, 165],
-        "price": "749.95",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100303363-ONE-1.png?v=1778616675",
-        "notes": ""
-    },
-    {
-        "gender": "mens",
-        "name": "Matriarch",
-        "brand": "Capita",
-        "styles": ["all-mountain"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "true-twin",
-        "flex": 5.5,
-        "lengths": [155, 158, 161],
-        "wide_lengths": [157, 160],
-        "price": "729.95",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100303365-ONE-1.png?v=1778648036",
-        "notes": ""
     },
 
     # United Shapes (25/26 images)
     {
-        "gender": "mens",
         "name": "Horizon",
         "brand": "United Shapes",
-        "styles": ["all-mountain"],
-        "skill": ["beginner", "intermediate", "advanced"],
-        "shape": "directional-twin",
-        "flex": 5,
-        "lengths": [143, 147, 151, 155, 159],
-        "price": "649",
+        "gender": "mens",
+        "price": "699.00",
         "image": "https://www.sportsbasement.com/cdn/shop/files/100295818_1.png?v=1766423862",
+
+        "styles": ["all-mountain", "freeride", "park"],
+        "skill": ["intermediate", "advanced"],
+
+        "terrain": ["groomers", "park", "steep", "off", "everything"],
+        "conditions": ["firm", "groomed", "powder",],
+        "feel": ["playful", "responsive", "balanced"],
+        "traits": ["mid", "powder", "butters", "rails", "jumps"],
+
+        "shape": "Directional",
+        "profile": "Traditional Camber + early rise nose",
+        "flex": 5,
+
+        "sizes": [
+            {
+                "length": 147,
+                "width": "Regular",
+                "waistWidth": 25,
+                "minWeight": 100,
+                "maxWeight": 170
+            },
+            {
+                "length": 151,
+                "width": "Regular",
+                "waistWidth": 25.3,
+                "minWeight": 120,
+                "maxWeight": 190
+            },
+            {
+                "length": 155,
+                "width": "Regular",
+                "waistWidth": 25.6,
+                "minWeight": 120,
+                "maxWeight": 200
+            },
+            {
+                "length": 159,
+                "width": "Regular",
+                "waistWidth": 25.9,
+                "minWeight": 140,
+                "maxWeight": 220
+            },
+            {
+                "length": 163,
+                "width": "Wide",
+                "waistWidth": 27,
+                "minWeight": 170,
+                "maxWeight": 260
+            },
+        ],
+
         "notes": "For those who like simple. Any board from the United Shapes line comes with matte top sheet. This board is for those who want to do everything, this board has no limits. "
                  "Not to mention the tortional flex this board has allows for quick response."
     },
     {
-        # Identity
-        "name": "",
-        "brand": "",
-        "gender": [""],
-        "price": "",
-        "image": "",
+        "name": "Cadet",
+        "brand": "United Shapes",
+        "gender": "mens",
+        "price": "799.00",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100295816_1.png?v=1766425330",
 
-        # Riding Style
-        "styles": [""],
-        "skill": [""],
+        "styles": ["freeride", "all-mountain"],
+        "skill": ["intermediate", "advanced"],
 
-        # Riding Characteristics
-        "terrain": [""],
-        "conditions": [""],
-        "feel": [""],
-        "traits": [""],
+        "terrain": ["groomers", "steep", "off", "everything"],
+        "conditions": ["firm", "groomed", "powder", "slush", "everything"],
+        "feel": ["responsive", "agro", "balanced"],
+        "traits": ["stiff", "stable", "carving", "powder", "ice", "jumps"],
 
-        "shape": "",
-        "profile": "",
-        "flex": ,
+        "shape": "Directional",
+        "profile": "Traditional Camber + early rise nose",
+        "flex": 8,
 
-        # Sizing
         "sizes": [
             {
-                "length": ,
-                "width": "",
-                "waistWidth": ,
-                "minWeight": ,
-                "maxWeight": 
+                "length": 150,
+                "width": "Regular",
+                "waistWidth": 25.4,
+                "minWeight": 100,
+                "maxWeight": 170
             },
             {
-                "length": ,
-                "width": "",
-                "waistWidth": ,
-                "minWeight": ,
-                "maxWeight": 
+                "length": 154,
+                "width": "Regular",
+                "waistWidth": 25.7,
+                "minWeight": 120,
+                "maxWeight": 190
             },
             {
-                "length": ,
-                "width": "",
-                "waistWidth": ,
-                "minWeight": ,
-                "maxWeight": 
+                "length": 156,
+                "width": "Regular",
+                "waistWidth": 25.8,
+                "minWeight": 120,
+                "maxWeight": 200
+            },
+            {
+                "length": 158,
+                "width": "Regular",
+                "waistWidth": 26,
+                "minWeight": 140,
+                "maxWeight": 220
+            },
+            {
+                "length": 162,
+                "width": "Regular",
+                "waistWidth": 26.3,
+                "minWeight": 170,
+                "maxWeight": 260
             },
         ],
 
-        "notes": (
-       )
-    }
-    {
-        "gender": "mens",
-        "name": "Deep Reach",
-        "brand": "United Shapes",
-        "styles": ["freeride"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "directional",
-        "flex": 8,
-        "lengths": [144, 148, 152, 156, 160],
-        "price": "749.00",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100311644-ONE-1.png?v=1784907685",
-        "notes": "The Deep Reach is amazing at holding edges, and carving really fun on those powder days."
-    },
-    {
-        "gender": "mens",
-        "name": "Cadet",
-        "brand": "United Shapes",
-        "styles": ["freeride", "carving", "all-mountain"],
-        "skill": ["intermediate", "advanced"],
-        "shape": "directional",
-        "flex": 8,
-        "lengths": [144, 148, 152, 156, 160],
-        "price": "599",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100295816_1.png?v=1766425330",
         "notes": "This board is so amazing at everything, looking for something that does everything this is the one (We had a customer heli ride in this). The stiffness on this board "
                  "allows it to be stable at high speeds, the edge control is instant this board wants to move."
     },
+    {
+        "name": "Deep Reach",
+        "brand": "United Shapes",
+        "gender": "mens",
+        "price": "799.00",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100311644-ONE-1.png?v=1784907685",
+
+        "styles": ["freeride", "all-mountain"],
+        "skill": ["intermediate", "advanced"],
+
+        "terrain": ["groomers", "steep", "off"],
+        "conditions": ["firm", "groomed", "powder"],
+        "feel": ["responsive", "agro", "balanced"],
+        "traits": ["stiff", "stable", "carving", "powder"],
+
+        "shape": "Directional Volume Shape",
+        "profile": "Directional Tapered",
+        "flex": 7,
+
+        "sizes": [
+            {
+                "length": 153,
+                "width": "Regular",
+                "waistWidth": 26.3,
+                "minWeight": 100,
+                "maxWeight": 170
+            },
+            {
+                "length": 156,
+                "width": "Regular",
+                "waistWidth": 26.6,
+                "minWeight": 120,
+                "maxWeight": 190
+            },
+            {
+                "length": 159,
+                "width": "Regular",
+                "waistWidth": 26.9,
+                "minWeight": 120,
+                "maxWeight": 200
+            },
+            {
+                "length": 162,
+                "width": "Regular",
+                "waistWidth": 27.2,
+                "minWeight": 140,
+                "maxWeight": 220
+            },
+        ],
+
+        "notes": "The Deep Reach is amazing at holding edges, and carving really fun on those powder days."
+    },
+
 
     # Lib Tech
     {

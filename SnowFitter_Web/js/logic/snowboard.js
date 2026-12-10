@@ -1,5 +1,4 @@
 function sbBoardHTML() {
-  <<!-- -->>
   return `<div class="tool-page page">
   <h2 class="tool-title">BOARD RECOMMENDER</h2>
   <p class="tool-desc">

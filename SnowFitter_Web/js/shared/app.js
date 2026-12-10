@@ -22,7 +22,7 @@ let favorites = JSON.parse(
 const $ = id => document.getElementById(id);
 let historyStack = [];
 let state = { sport: null, tool: null };
-let currentPage = 'landing';
+let currentPage = 'home';
  
 function goBack() {
   if (historyStack.length > 0) {
@@ -40,12 +40,46 @@ function navigate(page, data = {}) {
 function updateNav() {
   const bc = $('breadcrumb');
   const back = $('backBtn');
+
   const parts = [];
-  if (state.sport) parts.push(`<span>${state.sport === 'ski' ? '🎿 Ski' : '🏂 Snowboard'}</span>`);
-  if (state.tool) parts.push(`<span>›</span><span>${toolLabel(state.tool)}</span>`);
+
+  const directoryLabels = {
+    landing: 'Perfect Fit',
+    webcams: 'Mountain Webcams',
+    resources: 'Resources',
+    roads: 'Road Conditions'
+  };
+
+  if (directoryLabels[currentPage]){
+    parts.push(
+      `<span>${directoryLabels[currentPage]}</span>`
+    );
+  }
+
+  if (state.sport) {
+    const sportLabels = {
+      ski: '🎿 Ski',
+      snowboard: '🏂 Snowboard'
+    };
+  
+    parts.push(
+      `<span>${sportLabels[state.sport] || state.sport}</span>`
+    );
+
+  }
+
+  if (state.tool){
+    parts.push(
+      `<span></span><span>${toolLabel(state.tool)}</span>`
+    );
+  }
+
   bc.innerHTML = parts.join('');
-  back.style.display = historyStack.length > 0 ? 'block' : 'none';
+
+  back.style.display =
+      historyStack.length > 0 ? 'block' : 'none';
 }
+
 function toolLabel(t) {
   return {
     'ski-recommender':'Ski Finder',
@@ -58,31 +92,107 @@ function toolLabel(t) {
   }[t] || t;
 }
 function renderPage(page) {
-  updateNav();
+
+  currentPage = page;
+
   const app = $('app');
+
   const map = {
+
+    // Main 
+    home: homepageHTML,
+    webcams: webcamsHTML,
+    resources: resourcesHTML,
+    roads: roadsHTML,
+
+    // Snowfitter
     landing: landingHTML,
+
+    // Ski
     'ski-hub': skiHubHTML,
     'sb-hub': sbHubHTML,
     'ski-recommender': skiRecommenderHTML,
     'ski-boots': skiBootsHTML,
     'din-calc': dinCalcHTML,
     'ski-bindings': skiBindingsHTML,
+
+    // Snowboard
     'sb-board': sbBoardHTML,
     'sb-boots': sbBootsHTML,
     'sb-bindings': sbBindingsHTML,
+
+    // Accessories
     'acc-hub': accessoriesHubHTML,
     'helmet-finder': helmetFinderHTML,
     'goggle-finder': goggleFinderHTML,
     'backpack-finder': backpackFinderHTML,
     'bag-finder': bagFinderHTML
   };
-  if (page === 'landing') { state = { sport: null, tool: null }; updateNav(); }
-  app.innerHTML = (map[page] || landingHTML)();
+
+  const directoryPages = [
+    'home',
+    'webcams',
+    'resources',
+    'roads'
+  ];
+
+  const skiPages = [
+    'ski-hub',
+    'ski-recommender',
+    'ski-boots',
+    'din-calc',
+    'ski-bindings'
+  ];
+
+  const snowboardPages = [
+    'sb-hub',
+    'sb-board',
+    'sb-boots',
+    'sb-bindings'
+  ];
+
+  const accessoriesPages = [
+    'acc-hub',
+    'helmet-finder',
+    'goggle-finder',
+    'backpack-finder',
+    'bag-finder'
+  ];
+
+  if (directoryPages.includes(page)) {
+    state = {
+      sport: null,
+      tool: null,
+    };
+
+  } else if (skiPages.includes(page)) {
+
+    state.sport = 'ski';
+    state.tool = page === 'ski-hub' ? null : page;
+
+  } else if (snowboardPages.includes(page)) {
+
+    state.sport = 'snowboard';
+    state.tool = page === 'sb-hub' ? null : page;
+
+  } else if (accessoriesPages.includes(page)) {
+
+    state.sport = 'accessories';
+    state.tool = page === 'acc-hub' ? null : page;
+
+  }
+
+  app.innerHTML = (map[page] || homepageHTML)();
+
+  updateNav();
+
   if(page === 'ski-recommender') {
     setupPreferenceLimit();
   }
+
   renderCart();
+
+  window.scrollTo(0,0);
 }
  
 // UTILS

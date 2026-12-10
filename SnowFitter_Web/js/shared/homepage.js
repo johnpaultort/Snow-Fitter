@@ -1,127 +1,135 @@
+function homepageHTML() {
 
-function renderHomePage() {
-    const app = document.getElementById("app");
-
-    app.innerHTML = `
-        <main class="home-container">
+    return `
+        <main class="home-container page">
 
             <section class="home-hero">
-                <p class="home-eyebrow">YOUR MOUNTAIN COMPANION</p>
+
+                <p class="home-eyebrow">
+                    YOUR MOUNTAIN COMPANION
+                </p>
 
                 <h1>SNOW FITTER</h1>
 
                 <p class="home-subtitle">
-                    Everything you need before heading to the mountain.
+                    Everything you need before heading
+                    to the mountain.
                 </p>
+
             </section>
 
             <section class="home-directory">
 
                 <div class="directory-heading">
+
                     <h2>Explore</h2>
-                    <p>Choose where you want to go.</p>
+
+                    <p>
+                        Choose where your next adventure begins.
+                    </p>
+
                 </div>
 
                 <div class="directory-grid">
 
-                    <div class="directory-card"
-                         onclick="openDirectory('gear')">
+                    <!-- WEBCAMS -->
 
-                        <div class="card-icon">⛷</div>
-
-                        <div class="card-content">
-                            <h3>Find Your Fit</h3>
-                            <p>
-                                Discover skis, snowboards
-                                and the right equipment.
-                            </p>
-                        </div>
-
-                        <span class="card-arrow">→</span>
-                    </div>
-
-                    <div class="directory-card"
-                         onclick="openDirectory('roads')">
-
-                        <div class="card-icon">🚗</div>
-
-                        <div class="card-content">
-                            <h3>Road Conditions</h3>
-                            <p>
-                                Check chain controls,
-                                closures and highway conditions.
-                            </p>
-                        </div>
-
-                        <span class="card-arrow">→</span>
-                    </div>
-
-                    <div class="directory-card"
-                         onclick="openDirectory('webcams')">
+                    <button class="directory-card"
+                            onclick="navigate('webcams')">
 
                         <div class="card-icon">📹</div>
 
                         <div class="card-content">
+
                             <h3>Mountain Webcams</h3>
+
                             <p>
-                                See live mountain views
-                                from your favorite resorts.
+                                Explore live mountain views
+                                and resort conditions.
                             </p>
+
                         </div>
 
                         <span class="card-arrow">→</span>
-                    </div>
 
-                    <div class="directory-card"
-                         onclick="openDirectory('snow')">
+                    </button>
 
-                        <div class="card-icon">❄</div>
+                    <!-- RESOURCES -->
+
+                    <button class="directory-card"
+                            onclick="navigate('resources')">
+
+                        <div class="card-icon">📖</div>
 
                         <div class="card-content">
-                            <h3>Snow Reports</h3>
+
+                            <h3>Resources</h3>
+
                             <p>
-                                Explore snowfall,
-                                weather and mountain conditions.
+                                Discover magazines, gear reviews,
+                                industry news and snow culture.
                             </p>
+
                         </div>
 
                         <span class="card-arrow">→</span>
-                    </div>
+
+                    </button>
+
+                    <!-- ROAD CONDITIONS -->
+
+                    <button class="directory-card"
+                            onclick="navigate('roads')">
+
+                        <div class="card-icon">🚗</div>
+
+                        <div class="card-content">
+
+                            <h3>Road Conditions</h3>
+
+                            <p>
+                                Check chain controls, traffic,
+                                closures and highway conditions.
+                            </p>
+
+                        </div>
+
+                        <span class="card-arrow">→</span>
+
+                    </button>
+
+                    <!-- PERFECT FIT -->
+
+                    <button class="directory-card"
+                            onclick="navigate('landing')">
+
+                        <div class="card-icon">🎿</div>
+
+                        <div class="card-content">
+
+                            <h3>Find Your Perfect Fit</h3>
+
+                            <p>
+                                Discover skis, snowboards,
+                                boots, bindings and accessories.
+                            </p>
+
+                        </div>
+
+                        <span class="card-arrow">→</span>
+
+                    </button>
 
                 </div>
+
             </section>
 
             <footer class="home-footer">
+
                 SNOW FITTER · BUILT FOR THE MOUNTAINS
+
             </footer>
 
         </main>
     `;
-}
-
-function openDirectory(section) {
-
-    switch (section) {
-
-        case "gear":
-            // Connect this to your existing gear selection screen.
-            if (typeof renderStart === "function") {
-                renderStart();
-            } else {
-                console.warn("Gear selection function not connected yet.");
-            }
-            break;
-
-        case "roads":
-            console.log("Road Conditions page coming soon.");
-            break;
-
-        case "webcams":
-            console.log("Mountain Webcams page coming soon.");
-            break;
-
-        case "snow":
-            console.log("Snow Reports page coming soon.");
-            break;
-    }
 }

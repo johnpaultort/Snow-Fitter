@@ -2977,32 +2977,593 @@ SNOWBOARDS = [
         )
     },
     {
-        "name": "Storm Wolf",
+        "name": "Tweaker 2.0",
         "brand": "Jones",
         "gender": ["mens"],
-        "price": "699.95",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100308712_1.png?v=1779401974",
+        "price": "549.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100308724_1.png?v=1779471136&width=800&height=800&crop=center",
 
-        "styles": ["freeride"],
-        "skill": ["intermediate", "advanced"],
+        # Riding Style
+        "styles": ["all-mountain", "park"],
+        "skill": ["intermediate"],
 
-        "shape": "directional",
-        "profile": "",
-        "flex": 8,
+        # Riding Characteristics
+        "terrain": ["groomers", "park", "steep"],
+        "conditions": ["firm", "groomed", "slush"],
+        "feel": ["playful", "balanced"],
+        "traits": ["soft", "butter", "rails", "jumps"],
+
+        "shape": "True-Twin",
+        "profile": "True Medium Camber",
+        "flex": 5,
+
+        # Sizing
+        "sizes": [
+            {
+                "length": 149,
+                "width": "Regular",
+                "waistWidth": 24.8,
+                "minWeight": 110,
+                "maxWeight": 160
+            },
+            {
+                "length": 151,
+                "width": "Regular",
+                "waistWidth": 25,
+                "minWeight": 110,
+                "maxWeight": 160
+            },
+            {
+                "length": 154,
+                "width": "Regular",
+                "waistWidth": 25.2,
+                "minWeight": 120,
+                "maxWeight": 170
+            },
+            {
+                "length": 156,
+                "width": "Regular",
+                "waistWidth": 25.4,
+                "minWeight": 130,
+                "maxWeight": 180
+            },
+            {
+                "length": 157,
+                "width": "Wide",
+                "waistWidth": 26.3,
+                "minWeight": 130,
+                "maxWeight": 180
+            },
+            {
+                "length": 159,
+                "width": "Regular",
+                "waistWidth": 25.7,
+                "minWeight": 140,
+                "maxWeight": 190
+            },
+            {
+                "length": 160,
+                "width": "Wide",
+                "waistWidth": 26.6,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 162,
+                "width": "Regular",
+                "waistWidth": 26,
+                "minWeight": 160,
+                "maxWeight": 210
+            },
+        ],
 
         "notes": (
-            ""
-        )
+            "Freestyle by design, unrestricted by nature – the Tweaker 2.0 snowboard is the true twin rooted in all-mountain versatility. Its poppy camber and lively flex carve clean lines on groomers and soak up chatter in chopped snow, while keeping the ends playful enough to unlock flatland skills and session every side hit from the summit to lift line. Tap into a new tempo and discover freestyle without boundaries on the Tweaker 2.0."
+       )
     },
     {
-        "name": "Storm Chaser",
+        "name": "Twin Craft",
         "brand": "Jones",
         "gender": ["mens"],
-        "price": "729.95",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100308711_1.png?v=1779399040",
+        "price": "599.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100308714_1.png?v=1779404561&width=800&height=800&crop=center",
 
-        "styles": ["freeride"],
-        "skill": ["advanced"],
+        # Riding Style
+        "styles": ["all-mountain", "freeride"],
+        "skill": ["intermediate", "advanced"],
+
+        # Riding Characteristics
+        "terrain": [""],
+        "conditions": [""],
+        "feel": [""],
+        "traits": [""],
+
+        "shape": "",
+        "profile": "",
+        "flex": 6,
+
+        # Sizing
+        "sizes": [
+            {
+                "length": 146,
+                "width": "Regular",
+                "waistWidth": ,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": 150,
+                "width": "Regular",
+                "waistWidth": ,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": 154,
+                "width": "Regular",
+                "waistWidth": ,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": 158,
+                "width": "Regular",
+                "waistWidth": ,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": 162,
+                "width": "Regular",
+                "waistWidth": ,
+                "minWeight": ,
+                "maxWeight": 
+            },
+        ],
+
+        "notes": (
+       )
+    },
+    {
+        "name": "Mountain Twin",
+        "brand": "Jones",
+        "gender": ["mens"],
+        "price": "599.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100308721_1.png?v=1779465590&width=800&height=800&crop=center",
+
+        # Riding Style
+        "styles": ["all-mountain", "park", "freeride"],
+        "skill": ["intermediate"],
+
+        # Riding Characteristics
+        "terrain": ["groomers", "park", "steep", "off", "everything"],
+        "conditions": ["firm", "groomed", "powder", "slush", "everything"],
+        "feel": ["responsive", "balanced"],
+        "traits": ["mid", "stable", "powder", "jumps", "rails"],
+
+        "shape": "Directional-Twin",
+        "profile": "CamRock",
+        "flex": 6,
+
+        # Sizing
+        "sizes": [
+            {
+                "length": 149,
+                "width": "Regular",
+                "waistWidth": 24.4,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": 151,
+                "width": "Regular",
+                "waistWidth": 24.8,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": 153,
+                "width": "Wide",
+                "waistWidth": 25.7,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": 154,
+                "width": "Regular",
+                "waistWidth": 25.1,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": 156,
+                "width": "Wide",
+                "waistWidth": 25.9,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": 157,
+                "width": "Regular",
+                "waistWidth": 25.4,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": 158,
+                "width": "Ultra Wide",
+                "waistWidth": 27.8,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": 159,
+                "width": "Wide",
+                "waistWidth": 26.1,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": 160,
+                "width": "Regular",
+                "waistWidth": 25.7,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": 161,
+                "width": "Ultra Wide",
+                "waistWidth": 28,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": 162,
+                "width": "Wide",
+                "waistWidth": 26.3,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": 163,
+                "width": "Regular",
+                "waistWidth": ,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": 164,
+                "width": "Ultra Wide",
+                "waistWidth": 28.2,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": 165,
+                "width": "Wide",
+                "waistWidth": 26.7,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": 168,
+                "width": "Wide",
+                "waistWidth": 26.9,
+                "minWeight": ,
+                "maxWeight": 
+            },
+        ],
+
+        "notes": (
+            "The Mountain Twin has been a fixture in our line since day one and remains our bestselling snowboard in the line. Designed for riders who roam the whole resort, the Mountain Twin's medium flex and versatile CamRock profile slashes, jumps and carves every run, then keeps you afloat when the snow starts falling. Hone your skills, discover new lines and build your bag of tricks on our definitive do-it-all snowboard."
+       )
+    },
+    {
+        "name": "Mind Expander 2.0",
+        "brand": "Regular",
+        "gender": ["mens"],
+        "price": "629.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100308713_1.png?v=1779403675&width=800&height=800&crop=center",
+
+        # Riding Style
+        "styles": ["all-mountain", "freeride"],
+        "skill": ["intermediate", "advanced"],
+
+        # Riding Characteristics
+        "terrain": ["groomers", "steep", "off"],
+        "conditions": ["firm", "groomed", "powder", "slush"],
+        "feel": ["playful", "balanced"],
+        "traits": ["mid", "stable", "powder", "jumps"],
+
+        "shape": "Directional",
+        "profile": "Float CamRocker",
+        "flex": 7,
+
+        # Sizing
+        "sizes": [
+            {
+                "length": 142,
+                "width": "Regular",
+                "waistWidth": 24.8,
+                "minWeight": 110,
+                "maxWeight": 160
+            },
+            {
+                "length": 146,
+                "width": "Regular",
+                "waistWidth": 25.1,
+                "minWeight": 120,
+                "maxWeight": 170
+            },
+            {
+                "length": 150,
+                "width": "Regular",
+                "waistWidth": 25.4,
+                "minWeight": 130,
+                "maxWeight": 180
+            },
+            {
+                "length": 154,
+                "width": "Regular",
+                "waistWidth": 25.7,
+                "minWeight": 150,
+                "maxWeight": 200
+            },
+            {
+                "length": 158,
+                "width": "Regular",
+                "waistWidth": 26,
+                "minWeight": 170,
+                "maxWeight": 220 ("plus")
+            },
+            {
+                "length": 162,
+                "width": "Regular",
+                "waistWidth": 26.8,
+                "minWeight": 170,
+                "maxWeight": 220 ("plus")
+            },
+            {
+                "length": ,
+                "width": "",
+                "waistWidth": ,
+                "minWeight": ,
+                "maxWeight": 
+            },
+        ],
+
+        "notes": (
+            "Reimagine the mountain with the Mind Expander 2.0. The alternative all-mountain board, shaped by Chris Christenson, lets creative riders draw lines that blend freeride, freestyle and surf styles in all snow conditions. Redesigned with a new shape and profile, the board brings more versatility into the resort, without limiting what made it legendary in powder. Expand your mind – and your mountain – with the Mind Expander 2.0."
+       )
+    },
+    {
+        "name": "Hovercraft 2.0",
+        "brand": "Jones",
+        "gender": ["mens"],
+        "price": "649.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100291901.Hovercraft2.0.1.png?v=1766013699",
+        
+
+        "styles": ["freeride", "all-mountain"],
+        "skill": ["intermediate", "advanced"],
+
+        "terrain": ["groomers", "off"],
+        "conditions": ["firm", "groomed", "powder"],
+        "feel": ["responsive", "agro"],
+        "traits": ["stiff", "stable", "carving", "powder"],
+
+        "shape": "Volume-Shifted Directional",
+        "profile": "Float CamRock",
+        "flex": 6,
+
+        "sizes": [
+            {
+                "length": 144,
+                "width": "Regular",
+                "waistWidth": 25.1,
+                "minWeight": 90,
+                "maxWeight": 140
+            },
+            {
+                "length": 148,
+                "width": "Regular",
+                "waistWidth": 25.5,
+                "minWeight": 90,
+                "maxWeight": 140
+            },
+            {
+                "length": 152,
+                "width": "Regular",
+                "waistWidth": 25.9,
+                "minWeight": 110,
+                "maxWeight": 160
+            },
+            {
+                "length": 156,
+                "width": "Regular",
+                "waistWidth": 26.3,
+                "minWeight": 130,
+                "maxWeight": 180
+            },
+            {
+                "length": 160,
+                "width": "Regular",
+                "waistWidth": 26.7,
+                "minWeight": 160,
+                "maxWeight": 210
+            },
+            {
+                "length": 164,
+                "width": "Regular",
+                "waistWidth": 27.1,
+                "minWeight": 170,
+                "maxWeight": 220 ("plus")
+            },
+        ],
+
+        "notes": (
+            "An institution in the Jones line and a purpose-built powder craft, the Hovercraft 2.0 is built for unforgettable turns thanks to a volume-shifted design that enhances float and maneuverability in deep conditions. Weave lines in the trees, surf wide-open bowls and carve groomers on your way to the secret stash, the Hovercraft 2.0 reveals new lines on every mountain. Now evolved with Re-Up Tech stringers upcycled from old snowboards."
+       )
+    },
+    {
+        "name": "Aviator 2.0",
+        "brand": "Jones",
+        "gender": ["mens"],
+        "price": "649.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100291892.Aviator2.1.png?v=1765994099&width=800&height=800&crop=center",
+
+        "styles": ["all-mountain", "freeride", "park"],
+        "skill": ["intermediate", "advanced"],
+
+        "terrain": [""],
+        "conditions": [""],
+        "feel": [""],
+        "traits": [""],
+
+        "shape": "Directional Twin",
+        "profile": "True High Camber",
+        "flex": 8,
+
+        # Sizing
+        "sizes": [
+            {
+                "length": 147,
+                "width": "Regular",
+                "waistWidth": 24.2,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": 150,
+                "width": "Regular",
+                "waistWidth": 24.5,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": 153,
+                "width": "Wide",
+                "waistWidth": 25.9,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": 154,
+                "width": "Regular",
+                "waistWidth": 24.9,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": 156,
+                "width": "Regular",
+                "waistWidth": 25.1,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": 157,
+                "width": "Wide",
+                "waistWidth": 26.1,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": 158,
+                "width": "Regular",
+                "waistWidth": 25.3,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": 159,
+                "width": "Wide",
+                "waistWidth": 26.3,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": 160,
+                "width": "Regular",
+                "waistWidth": 25.5,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": 162,
+                "width": "Regular",
+                "waistWidth": 25.6,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": 163,
+                "width": "Wide",
+                "waistWidth": 26.6,
+                "minWeight": ,
+                "maxWeight": 
+            },
+        ],
+
+        "notes": (
+            "The Aviator 2.0 is a performance all-mountain board for banking turns, getting airborne and pitching into the fall line with full commitment. This precision-focused directional twin features a full camber profile and responsive, lightweight core to inspire Mach speed descents and g-force turns with steely composure. Lock onto every line, clear for take off and landing, and push your riding to new heights with the Aviator 2.0."
+       )
+    },
+    {
+        "name": "Tweaker Pro 2.0",
+        "brand": "Jones",
+        "gender": ["mens"],
+        "price": "649.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100308723_1.png?v=1779472559&width=800&height=800&crop=center",
+
+        "styles": [""],
+        "skill": [""],
+
+        "terrain": [""],
+        "conditions": [""],
+        "feel": [""],
+        "traits": [""],
+
+        "shape": "",
+        "profile": "",
+        "flex": ,
+
+        "sizes": [
+            {
+                "length": ,
+                "width": "",
+                "waistWidth": ,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": ,
+                "width": "",
+                "waistWidth": ,
+                "minWeight": ,
+                "maxWeight": 
+            },
+            {
+                "length": ,
+                "width": "",
+                "waistWidth": ,
+                "minWeight": ,
+                "maxWeight": 
+            },
+        ],
+
+        "notes": (
+       )
+    },
+    {
+        "name": "Stratos",
+        "brand": "Jones",
+        "gender": ["mens"],
+        "price": "679.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100291897.Stratos.1.png?v=1766000848",
+
+        "styles": ["freeride", "all-mountain"],
+        "skill": ["intermediate", "advanced"],
 
         "shape": "directional",
         "profile": "",
@@ -3067,6 +3628,24 @@ SNOWBOARDS = [
         )
     },
     {
+        "name": "Storm Wolf",
+        "brand": "Jones",
+        "gender": ["mens"],
+        "price": "699.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100308712_1.png?v=1779401974",
+
+        "styles": ["freeride"],
+        "skill": ["intermediate", "advanced"],
+
+        "shape": "directional",
+        "profile": "",
+        "flex": 8,
+
+        "notes": (
+            ""
+        )
+    },
+    {
         "name": "Mountain Twin Pro",
         "brand": "Jones",
         "gender": ["mens"],
@@ -3085,32 +3664,14 @@ SNOWBOARDS = [
         )
     },
     {
-        "name": "Hovercraft 2.0",
+        "name": "Storm Chaser",
         "brand": "Jones",
         "gender": ["mens"],
-        "price": "649.95",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100291901.Hovercraft2.0.1.png?v=1766013699",
+        "price": "729.95",
+        "image": "https://www.sportsbasement.com/cdn/shop/files/100308711_1.png?v=1779399040",
 
         "styles": ["freeride"],
-        "skill": ["intermediate", "advanced"],
-
-        "shape": "directional",
-        "profile": "",
-        "flex": 6,
-
-        "notes": (
-            ""
-        )
-    },
-    {
-        "name": "Stratos",
-        "brand": "Jones",
-        "gender": ["mens"],
-        "price": "679.95",
-        "image": "https://www.sportsbasement.com/cdn/shop/files/100291897.Stratos.1.png?v=1766000848",
-
-        "styles": ["freeride", "all-mountain"],
-        "skill": ["intermediate", "advanced"],
+        "skill": ["advanced"],
 
         "shape": "directional",
         "profile": "",

@@ -1,2 +1,2 @@
-renderPage('landing');
-renderCart();
+renderPage('home');
+playSnowIntro();

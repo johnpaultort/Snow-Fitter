@@ -831,7 +831,7 @@ nav{
     max-width: 1150px;
     margin: 0 auto;
     padding: 65px 25px 30px;
-    color: white;
+    color: var(--ski);
 }
 
 .home-hero {
@@ -852,10 +852,11 @@ nav{
     letter-spacing: 2px;
     line-height: 1;
     margin-bottom: 15px;
+    color: var(--ski);
 }
 
 .home-subtitle {
-    color: #999;
+    color: var(--ski);
     font-family: 'DM Sans', sans-serif;
     font-size: 16px;
 }
@@ -871,7 +872,7 @@ nav{
 }
 
 .directory-heading p {
-    color: #888;
+    color: var(--ski);
     font-size: 14px;
 }
 
@@ -922,10 +923,11 @@ nav{
     font-family: 'DM Sans', sans-serif;
     font-size: 17px;
     margin-bottom: 8px;
+    color: var(--ski);
 }
 
 .card-content p {
-    color: #929292;
+    color: var(--ski);
     font-size: 13px;
     line-height: 1.6;
     max-width: 280px;
@@ -966,4 +968,204 @@ nav{
         min-height: 125px;
         padding: 18px;
     }
+}
+
+/* ================================
+   DIRECTORY IMPROVEMENTS
+================================ */
+
+.directory-card {
+    width: 100%;
+    text-align: left;
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+}
+
+.directory-link {
+    text-decoration: none;
+    color: var(--text);
+}
+
+.directory-card:focus-visible {
+    outline: 2px solid var(--ski);
+    outline-offset: 4px;
+}
+
+.directory-card .card-content {
+    flex: 1;
+}
+
+.directory-card .card-arrow {
+    transition: transform 0.25s ease;
+}
+
+.directory-card:hover .card-arrow {
+    transform: translateX(5px);
+}
+
+.directory-card {
+    animation: directoryEnter 0.5s ease both;
+}
+
+.directory-card:nth-child(1) {
+    animation-delay: 0.05s;
+}
+
+.directory-card:nth-child(2) {
+    animation-delay: 0.10s;
+}
+
+.directory-card:nth-child(3) {
+    animation-delay: 0.15s;
+}
+
+.directory-card:nth-child(4) {
+    animation-delay: 0.20s;
+}
+
+@keyframes directoryEnter {
+
+    from {
+        opacity: 0;
+        translate: 0 15px;
+    }
+
+    to {
+        opacity: 1;
+        translate: 0 0;
+    }
+
+}
+
+
+/* ================================
+   SNOWFALL INTRO ANIMATION
+================================ */
+
+#snow-intro {
+
+    position: fixed;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: var(--bg);
+
+    z-index: 99999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+
+    transition: opacity 0.6s ease;
+
+}
+
+#snow-canvas {
+
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    pointer-events: none;
+
+}
+
+.intro-content {
+
+    position: relative;
+    z-index: 2;
+
+    text-align: center;
+
+    animation: introLogo 1s ease both;
+
+}
+
+.intro-mountain {
+
+    width: 100px;
+    height: 60px;
+
+    color: var(--ski);
+
+    margin-bottom: 15px;
+
+}
+
+.intro-content h1 {
+
+    font-family: 'Bebas Neue', sans-serif;
+
+    font-size: clamp(3rem, 10vw, 7rem);
+
+    color: var(--ski);
+
+    letter-spacing: 0.12em;
+
+    line-height: 1;
+
+}
+
+.intro-content p {
+
+    font-family: 'DM Sans', sans-serif;
+
+    font-size: 11px;
+
+    letter-spacing: 4px;
+
+    color: var(--muted);
+
+    margin-top: 20px;
+
+}
+
+#snow-intro.intro-hidden {
+
+    opacity: 0;
+
+    pointer-events: none;
+
+}
+
+@keyframes introLogo {
+
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+
+
+/* ================================
+   REDUCED MOTION ACCESSIBILITY
+================================ */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #snow-intro {
+        display: none;
+    }
+
+    .directory-card,
+    .page,
+    .intro-content {
+        animation: none;
+        transition: none;
+    }
+
+}
+
 }

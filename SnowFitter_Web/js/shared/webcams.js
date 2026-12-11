@@ -1,54 +1,140 @@
 
+// =============================
+// WEBCAM CONFIGURATION
+// =============================
+
+function youtubeCamera(id, name, videoId, elevation = '', image = '') {
+    return {
+        id,
+        name,
+        elevation,
+        image,
+        thumbnail: `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`,
+        url: `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&mute=1&playsinline=1`
+    };
+}
+
 const WEBCAM_RESORTS = [
     {
         id: 'mammoth',
         name: 'Mammoth Mountain',
-        logo: 'images/resorts/mammoth.png',
+        logo: 'js/images/resort/mammoth.webp',
         website: 'https://www.mammothmountain.com/on-the-mountain/mammoth-webcam',
-        cameras: []
+
+        cameras: [
+            youtubeCamera(
+                'main-lodge',
+                'Main Lodge',
+                'm4u2kGpkYD4',
+                '8,909 ft',
+                'images/webcams/mammoth/main-lodge.jpg'
+            ),
+            youtubeCamera(
+                'summit',
+                'The Summit',
+                'awxz_oIlJE0',
+                '11,053 ft'
+            ),
+            youtubeCamera(
+                'mccoy',
+                'McCoy Station',
+                'jFK8bVYad0M',
+                '9,630 ft'
+            ),
+            youtubeCamera(
+                'canyon',
+                'Canyon Lodge',
+                '9--ZgYEZBhk',
+                '8,343 ft'
+            ),
+            youtubeCamera(
+                'eagle',
+                'Eagle Lodge',
+                'BH-9QONvk1A',
+                '7,953 ft'
+            ),
+            youtubeCamera(
+                'village',
+                'The Village',
+                'MwHWDokyUhw',
+                '8,100 ft'
+            )
+        ]
     },
     {
         id: 'june',
         name: 'June Mountain',
-        logo: 'images/resorts/june.png',
+        logo: 'js/images/resort/june.jpeg',
         website: 'https://www.junemountain.com/mountain-information/live-cams',
+
         cameras: [
-            {
-                id: 'main-lodge',
-                name: 'Main Lodge',
-                elevation: "8,909 ft",
-                image: 'images/webcams/mammoth/main-lodge.jpg',
-                url: 'https://www.youtube-nocookie.com/embed/m4u2kGpkYD4?autoplay=1&mute=1&playsinline=1'
-            }
+            youtubeCamera(
+                'chalet',
+                'Chalet Cam',
+                'itJI-3uiYkI',
+                '8,681 ft'
+            ),
+            youtubeCamera(
+                'patrol',
+                'June Patrol Cam',
+                '-U--7tKsSQU',
+                '8,681 ft'
+            ),
+            youtubeCamera(
+                'j3',
+                'Chair J3 Cam',
+                '-8keQPZV3rw',
+                '9,215 ft'
+            )
         ]
     },
     {
         id: 'bigbear',
         name: 'Big Bear Mountain Resort',
-        logo: 'images/resorts/bigbear.png',
+        logo: 'js/images/resort/bear.png',
         website: 'https://www.bigbearmountainresort.com/webcams',
+
         cameras: [
-            {
-                name: 'Snow Summit - Miracle Mile',
-                url: 'https://www.youtube-nocookie.com/embed/1sa8cuSm7dk'
-            }
+            youtubeCamera(
+                'miracle-mile',
+                'Snow Summit - Miracle Mile',
+                '1sa8cuSm7dk'
+            )
         ]
     },
     {
         id: 'mountainhigh',
         name: 'Mountain High',
-        logo: 'images/resorts/mountainhigh.png',
+        logo: 'js/images/resort/mthigh.jpeg',
         website: 'https://www.mthigh.com/',
-        cameras: []
+
+        cameras: [
+            youtubeCamera(
+                'west-base',
+                'West Base',
+                'YcQT1a6K1Mo'
+            )
+        ]
     },
     {
         id: 'palisades',
         name: 'Palisades Tahoe',
-        logo: 'images/resorts/palisades.png',
+        logo: 'js/images/resort/palisades.jpeg',
         website: 'https://www.palisadestahoe.com/mountain-information/webcams',
-        cameras: []
+
+        cameras: [
+            {
+                id: 'high-camp',
+                name: 'High Camp / Scope Cam',
+                elevation: '8,200 ft',
+                url: 'https://relay.ozolio.com/pub.api?cmd=embed&oid=EMB_EIFC0000015B'
+            }
+        ]
     }
 ];
+
+let activeWebcam = null;
+let selectedWebcamResort = null;
 
 
 // =============================
@@ -56,6 +142,9 @@ const WEBCAM_RESORTS = [
 // =============================
 
 function webcamsHTML() {
+
+    activeWebcam = null;
+    selectedWebcamResort = null;
 
     return `
         <main class="home-container page">
@@ -79,6 +168,7 @@ function webcamsHTML() {
 
                 ${WEBCAM_RESORTS.map(resort => `
                     <button
+                        type="button"
                         class="resort-card"
                         onclick="showResortCameras('${resort.id}')">
 
@@ -86,6 +176,7 @@ function webcamsHTML() {
                             class="resort-logo"
                             src="${resort.logo}"
                             alt="${resort.name} logo"
+                            loading="lazy"
                             onerror="this.hidden = true"
                         >
 
@@ -116,6 +207,73 @@ function webcamsHTML() {
 
 
 // =============================
+// IMAGE FALLBACK SYSTEM
+// =============================
+
+function webcamImageFallback(img) {
+
+    const next = img.dataset.fallback;
+
+    if (next) {
+
+        img.dataset.fallback = img.dataset.logo || '';
+        img.dataset.logo = '';
+        img.src = next;
+
+    } else {
+
+        img.hidden = true;
+
+    }
+}
+
+
+// =============================
+// WEBCAM PREVIEW
+// =============================
+
+function webcamPreviewHTML(resort, camera, index) {
+
+    const image =
+        camera.image ||
+        camera.thumbnail ||
+        resort.logo;
+
+    const fallback = camera.image
+        ? (camera.thumbnail || resort.logo)
+        : (camera.thumbnail ? resort.logo : '');
+
+    return `
+        <button
+            type="button"
+            class="webcam-preview"
+            aria-label="Watch ${camera.name} live"
+            onclick="playWebcam('${resort.id}', ${index})">
+
+            <img
+                src="${image}"
+                data-fallback="${fallback}"
+                data-logo="${camera.image && camera.thumbnail ? resort.logo : ''}"
+                alt="${camera.name} preview"
+                loading="lazy"
+                decoding="async"
+                onerror="webcamImageFallback(this)"
+            >
+
+            <span class="webcam-play-icon">
+                ▶
+            </span>
+
+            <span class="webcam-play-label">
+                WATCH LIVE
+            </span>
+
+        </button>
+    `;
+}
+
+
+// =============================
 // DISPLAY RESORT CAMERAS
 // =============================
 
@@ -131,73 +289,81 @@ function showResortCameras(resortId) {
 
     if (!resort || !display) return;
 
+    activeWebcam = null;
+    selectedWebcamResort = resortId;
+
     display.innerHTML = `
+
         <div class="webcam-heading">
 
             <h2>${resort.name}</h2>
 
-            <p>Select a camera to watch live.</p>
+            <p>
+                Select a camera to watch live.
+                Preview images are not live video.
+            </p>
 
         </div>
 
         <div class="webcam-grid">
 
-            ${resort.cameras.map(camera => `
+            ${resort.cameras.map((camera, index) => `
+
                 <article class="webcam-card">
 
                     <div class="webcam-card-header">
 
                         <h3>${camera.name}</h3>
 
-                        <span>${camera.elevation || ''}</span>
+                        <span>
+                            ${camera.elevation || ''}
+                        </span>
 
                     </div>
 
-                    <div class="webcam-player"
-                         id="camera-${index}">
+                    <div
+                        class="webcam-player"
+                        id="camera-${resort.id}-${index}">
 
-                        <button
-                            class="webcam-preview"
-                            onclick="playWebcam('${resort.id}', ${index})">
-                            
-                            <img
-                                src="${camera.image}"
-                                alt="${camera.name}"
-                                loading="lazy"
-                                decoding="async"
-                                onerror="this.hidden = true"
-                            >
+                        ${webcamPreviewHTML(
+                            resort,
+                            camera,
+                            index
+                        )}
 
-                            <span class="webcam-play-icon">
-                                ▶
-                            </span>
-
-                            <span class="webcam-play-label">
-                                WATCH LIVEE!
-                            </span>
-                        </button>
                     </div>
 
                     <button
+                        type="button"
                         class="webcam-stop"
                         onclick="stopWebcam('${resort.id}', ${index})">
 
                         Stop Camera
+
                     </button>
 
                 </article>
+
             `).join('')}
 
         </div>
 
         ${resort.cameras.length === 0 ? `
+
             <div class="info-box">
-                Embedded cameras for this resort
-                are not configured yet.
+                Embedded cameras are not configured yet.
             </div>
+
         ` : ''}
 
-        <a class="webcam-source"
+        <p class="info-box">
+            Streams may be offline or restricted by
+            their provider. If a camera does not play,
+            use the official source below.
+        </p>
+
+        <a
+            class="webcam-source"
             href="${resort.website}"
             target="_blank"
             rel="noopener noreferrer">
@@ -214,14 +380,13 @@ function showResortCameras(resortId) {
 }
 
 
-let activeWebcam = null;
-
-
 // =============================
 // PLAY LIVE WEBCAM
 // =============================
 
 function playWebcam(resortId, cameraIndex) {
+
+    if (selectedWebcamResort !== resortId) return;
 
     const resort = WEBCAM_RESORTS.find(
         item => item.id === resortId
@@ -229,9 +394,13 @@ function playWebcam(resortId, cameraIndex) {
 
     const camera = resort?.cameras[cameraIndex];
 
-    if (!camera) return;
+    const player = document.getElementById(
+        `camera-${resortId}-${cameraIndex}`
+    );
 
-    // Stop the previous camera.
+    if (!camera || !player) return;
+
+    // Stop the previously playing camera.
 
     if (activeWebcam) {
 
@@ -241,12 +410,6 @@ function playWebcam(resortId, cameraIndex) {
         );
 
     }
-
-    const player = document.getElementById(
-        `camera-${cameraIndex}`
-    );
-
-    if (!player) return;
 
     player.innerHTML = `
         <iframe
@@ -270,6 +433,13 @@ function playWebcam(resortId, cameraIndex) {
 
 function stopWebcam(resortId, cameraIndex) {
 
+    if (
+        activeWebcam?.resortId !== resortId ||
+        activeWebcam?.cameraIndex !== cameraIndex
+    ) {
+        return;
+    }
+
     const resort = WEBCAM_RESORTS.find(
         item => item.id === resortId
     );
@@ -277,37 +447,18 @@ function stopWebcam(resortId, cameraIndex) {
     const camera = resort?.cameras[cameraIndex];
 
     const player = document.getElementById(
-        `camera-${cameraIndex}`
+        `camera-${resortId}-${cameraIndex}`
     );
 
-    if (!camera || !player) {
-        activeWebcam = null;
-        return;
+    if (camera && player) {
+
+        player.innerHTML = webcamPreviewHTML(
+            resort,
+            camera,
+            cameraIndex
+        );
+
     }
-
-    player.innerHTML = `
-        <button
-            class="webcam-preview"
-            onclick="playWebcam('${resortId}', ${cameraIndex})">
-
-            <img
-                src="${camera.image}"
-                alt="${camera.name}"
-                loading="lazy"
-                onerror="this.hidden = true"
-            >
-
-            <span class="webcam-play-icon">
-                ▶
-            </span>
-
-            <span class="webcam-play-label">
-                WATCH LIVE
-            </span>
-
-        </button>
-    `;
 
     activeWebcam = null;
 }
-

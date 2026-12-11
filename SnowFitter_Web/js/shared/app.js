@@ -26,12 +26,14 @@ function goBack() {
     renderPage(prev);
   }
 }
+
 function navigate(page, data = {}) {
   historyStack.push(currentPage);
   currentPage = page;
   Object.assign(state, data);
   renderPage(page);
 }
+
 function updateNav() {
   const bc = $('breadcrumb');
   const back = $('backBtn');
@@ -86,6 +88,7 @@ function toolLabel(t) {
     'sb-bindings':'Binding Recommender'
   }[t] || t;
 }
+
 function renderPage(page) {
 
   currentPage = page;

@@ -21,80 +21,13 @@ function directoryLink(icon, title, description, url) {
 
 
 // =============================
-// MOUNTAIN WEBCAMS
-// =============================
-
-function webcamsHTML() {
-
-    return `
-        <main class="home-container page">
-
-            <section class="home-hero">
-
-                <p class="home-eyebrow">
-                    MOUNTAIN CONDITIONS
-                </p>
-
-                <h1>WEBCAMS</h1>
-
-                <p class="home-subtitle">
-                    Explore mountain conditions before
-                    heading to the resort.
-                </p>
-
-            </section>
-
-            <div class="directory-grid">
-
-                ${directoryLink(
-                    '🏔️',
-                    'Mammoth Mountain',
-                    'Resort webcams and mountain conditions.',
-                    'https://www.mammothmountain.com/'
-                )}
-
-                ${directoryLink(
-                    '🏔️',
-                    'June Mountain',
-                    'Explore June Mountain conditions.',
-                    'https://www.junemountain.com/'
-                )}
-
-                ${directoryLink(
-                    '🏔️',
-                    'Big Bear Mountain Resort',
-                    'Bear Mountain, Snow Summit and Snow Valley.',
-                    'https://www.bigbearmountainresort.com/'
-                )}
-
-                ${directoryLink(
-                    '🏔️',
-                    'Mountain High',
-                    'Southern California mountain conditions.',
-                    'https://www.mthigh.com/'
-                )}
-
-                ${directoryLink(
-                    '🏔️',
-                    'Palisades Tahoe',
-                    'Explore Lake Tahoe mountain conditions.',
-                    'https://www.palisadestahoe.com/'
-                )}
-
-            </div>
-
-        </main>
-    `;
-}
-
-
-// =============================
 // EXTERNAL RESOURCES
 // =============================
 
 function resourcesHTML() {
 
     return `
+
         <main class="home-container page">
 
             <section class="home-hero">
@@ -169,6 +102,10 @@ function resourcesHTML() {
 
 function roadsHTML() {
 
+    const quickMapURL = 
+        'https://quickmap.dot.ca.gov/?view=33.7250%2C-117.9529%2C10&layers=full_closures%2Clane_closures%2Cspeed';
+        
+
     return `
         <main class="home-container page">
 
@@ -187,45 +124,118 @@ function roadsHTML() {
 
             </section>
 
-            <div class="directory-grid">
+            <!-- Cal Trans QUICKMAP -->
 
-                ${directoryLink(
-                    '🗺️',
-                    'Caltrans QuickMap',
-                    'Traffic, chain controls, cameras and closures.',
-                    'https://quickmap.dot.ca.gov/'
-                )}
+            <section class="quickmap-section">
+                <div class="quickmap-header">
 
-                ${directoryLink(
-                    '🚗',
-                    'California Highway Conditions',
-                    'Check current conditions by highway number.',
-                    'https://roads.dot.ca.gov/'
-                )}
+                    <div class="quickmap-icon">🗺️</div>
+                    <div>
+                        <h2>CALTRANS QUICKMAP</h2>
 
-                ${directoryLink(
-                    '⚠️',
-                    'CHP Traffic Incidents',
-                    'California Highway Patrol traffic reports.',
-                    'https://cad.chp.ca.gov/'
-                )}
+                        <p>
+                            Official California traffic
+                            and highway information.
+                        </p>
+                    </div>
+                </div>
 
-                ${directoryLink(
-                    '❄️',
-                    'Caltrans Winter Driving',
-                    'Chain requirements and winter driving safety.',
-                    'https://dot.ca.gov/travel/winter-driving-tips'
-                )}
+                <div class="quickmap-live">
 
-            </div>
+                    <iframe 
+                        src="${quickMapURL}"
+                        title="Caltrans Live QuickMap"
+                        loading="eager"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+
+                <div class="quickmap-features">
+
+                    <div>❄️ Chain Controls</div>
+
+                    <div>🚗 Traffic Speeds</div>
+
+                    <div>🚧 Road Closures</div>
+
+                    <div>📹 Highway Cameras</div>
+
+                    <div>⚠️ CHP Incidents</div>
+
+                    <div>🚜 Snow Plows</div>
+                </div>
+
+                <a class="quickmap-button"
+                   href="${quickMapURL}"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    OPEN LIVE QUICKMAP ↗
+
+                </a>
+
+                <p class="quickmap-note">
+                    Enable the Chain Controls layer on
+                    QuickMap to view current chain restrictions.
+                    Live information is provided by Caltrans.
+                </p>
+
+            </section>
+
+            <!-- ADDITIONAL ROAD RESOURCES -->
+
+            <section class="road-resources">
+
+                <div class="directory-heading">
+
+                    <h2>ADDITIONAL ROAD RESOURCES</h2>
+
+                    <p>
+                        Official resources for safe mountain travel.
+                    </p>
+
+                </div>
+
+                <div class="directory-grid">
+
+                    ${directoryLink(
+                        '🚗',
+                        'California Highway Conditions',
+                        'Check current conditions by highway number.',
+                        'https://roads.dot.ca.gov/'
+                    )}
+
+                    ${directoryLink(
+                        '⚠️',
+                        'CHP Traffic Incidents',
+                        'California Highway Patrol traffic reports.',
+                        'https://cad.chp.ca.gov/'
+                    )}
+
+                    ${directoryLink(
+                        '❄️',
+                        'Caltrans Winter Driving',
+                        'Chain requirements and winter driving safety.',
+                        'https://dot.ca.gov/travel/winter-driving-tips'
+                    )}
+
+                </div>
+
+            </section>
 
             <div class="warning-box">
 
-                Always verify current chain requirements
-                and road closures through official sources
-                before traveling.
+                Always verify current chain requirements,
+                weather conditions and road closures
+                through official sources before traveling.
 
             </div>
+
+            <footer class="home-footer">
+
+                SNOW FITTER · BUILT FOR THE MOUNTAINS
+
+            </footer>
 
         </main>
     `;

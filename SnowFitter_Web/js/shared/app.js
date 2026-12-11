@@ -5,11 +5,6 @@ window.GEAR_DATA = window.GEAR_DATA || {
     snowboard_boots: [],
     snowboard_bindings: [],
     ski_bindings: [],
-
-    helmets: [],
-    goggles: [],
-    backpacks: [],
-    bags: [],
 };
 
 let gearCart = [];
@@ -120,13 +115,6 @@ function renderPage(page) {
     'sb-board': sbBoardHTML,
     'sb-boots': sbBootsHTML,
     'sb-bindings': sbBindingsHTML,
-
-    // Accessories
-    'acc-hub': accessoriesHubHTML,
-    'helmet-finder': helmetFinderHTML,
-    'goggle-finder': goggleFinderHTML,
-    'backpack-finder': backpackFinderHTML,
-    'bag-finder': bagFinderHTML
   };
 
   const directoryPages = [
@@ -151,14 +139,6 @@ function renderPage(page) {
     'sb-bindings'
   ];
 
-  const accessoriesPages = [
-    'acc-hub',
-    'helmet-finder',
-    'goggle-finder',
-    'backpack-finder',
-    'bag-finder'
-  ];
-
   if (directoryPages.includes(page)) {
     state = {
       sport: null,
@@ -174,12 +154,6 @@ function renderPage(page) {
 
     state.sport = 'snowboard';
     state.tool = page === 'sb-hub' ? null : page;
-
-  } else if (accessoriesPages.includes(page)) {
-
-    state.sport = 'accessories';
-    state.tool = page === 'acc-hub' ? null : page;
-
   }
 
   app.innerHTML = (map[page] || homepageHTML)();
@@ -490,11 +464,6 @@ function landingHTML() {
       <p>Snowboard gear by riding style and sizing.</p>
       <span class="sport-arrow">Let's get fitted →</span>
     </div>
-    <div class="sport-card accessories-card" onclick="chooseSport('accessories')">
-      <span class="sport-icon">🪖</span><h2>ACCESSORIES</h2>
-      <p>Accessories recommender by what you are looking for (bags, helmets, goggles, and more).</p>
-      <span class="sport-arrow">Let't find accessories →</span>
-    </div>
   </div>
 </div>`;
 }
@@ -508,9 +477,6 @@ function chooseSport(sport) {
   }
   else if (sport === 'snowboard'){
       navigate('sb-hub');
-  }
-  else if (sport === 'accessories'){
-      navigate('acc-hub')
   }
 }
  
@@ -565,41 +531,6 @@ function sbHubHTML() {
       <div class="tool-icon">🔗</div><h3>Binding Recommender</h3>
       <p>Find the right bindings to match your style of riding.</p>
     </div>
-  </div>
-</div>`;
-}
-
-
-// Accessories Hub
-function accessoriesHubHTML() {
-  return `<div class="hub page">
-  <div class="hub-header">
-    <div class="hero-tag" style="margin-bottom:.75rem;">🏂 Accessories Tool</div>
-    <h2>What are you looking for?</h2>
-    <p>Choose a tool.</p>
-  </div>
-
-  <div class="tool-grid">
-    <div class="tool-card" onclick="navigate('helmet-finder',{tool:'helmet-finder'})">
-      <div class="tool-icon">🪖</div><h3>Helmet Recommender</h3>
-      <p>Find the right helmet according to what you are after.</p>
-    </div>
-
-    <div class="tool-card" onclick="navigate('goggle-finder',{tool:'goggle-finder'})">
-      <div class="tool-icon">🥽</div><h3>Goggle Finder</h3>
-      <p>Find the right goggles.</p>
-    </div>
-
-    <div class="tool-card" onclick="navigate('backpack-finder',{tool:'backpack-finder'})">
-      <div class="tool-icon">🧳</div><h3>Backpack Finder</h3>
-      <p>Find the right backpack to fit your needs.</p>
-    </div>
-
-    <div class="tool-card" onclick="navigate('bag-finder',{tool:'bag-finder'})">
-      <div class="tool-icon">🧳</div><h3>Travel Bag Finder</h3>
-      <p>Find the right travel bag for skis or snowboards.</p>
-    </div>
-
   </div>
 </div>`;
 }

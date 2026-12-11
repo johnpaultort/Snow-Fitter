@@ -111,7 +111,7 @@ function homepageHTML() {
 
                             <p>
                                 Discover skis, snowboards,
-                                boots, bindings and accessories.
+                                boots, and bindings.
                             </p>
 
                         </div>
